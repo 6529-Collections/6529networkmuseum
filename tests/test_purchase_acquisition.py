@@ -24,6 +24,7 @@ from validate import (  # noqa: E402
     validate_acquisition_authorization,
     validate_event_history,
     validate_proposed_acquisition_layout,
+    validate_provenance_schedule,
     validate_purchase_provenance_joins,
     validate_public_payload,
     validate_register_purchase_lots,
@@ -99,6 +100,225 @@ class PurchaseAcquisitionTests(unittest.TestCase):
         temporary, _records = self.make_purchase_chain()
         self.addCleanup(temporary.cleanup)
         self.assertEqual([], validate_records(Path(temporary.name)))
+
+    def split_purchase(self, second_log: int = 0) -> tuple[dict, dict]:
+        rows = {name: load_fixture(name) for name in PURCHASE_ENVELOPE_FIXTURES}
+        authorization = rows["acquisition-authorization.json"]["payload"]
+        lot = rows["accession-lot.json"]["payload"]
+        certificate = rows["accession.json"]["payload"]
+        oid = "6529NM.2026.001.2"
+        caip = authorization["assets"][0]["caip19"].rsplit("/", 1)[0] + "/2"
+        tx = "0x" + "c" * 64
+        block = 12345679
+        time = "2026-07-28T00:00:12Z"
+        block_hash = "0x" + "a" * 64
+        authorization["references"].append(oid)
+        authorization["assets"].append(dict(
+            authorization["assets"][0], object_id=oid, title="Example Work #2",
+            token_id="2", caip19=caip, custody_receipt_log=second_log,
+        ))
+        payment_logs = authorization["consideration"]["payment_transaction"]["transfer_logs"]
+        payment_logs.append(dict(payment_logs[0], object_id=oid, log_index=8))
+        receipts = authorization["custody_receipts"]
+        receipts.append(dict(
+            receipts[0], transaction_hash=tx, block_number=block, block_time=time,
+            logs=[{"object_id": oid, "log_index": second_log}],
+        ))
+
+        lot["object_ids"].append(oid)
+        schedule = lot["provenance_schedule"]
+        first = schedule.pop("common_receipt")
+        second = copy.deepcopy(first)
+        second.update(transaction_hash=tx, block_number=block, block_hash=block_hash,
+                      block_time=time, log_indices={oid: second_log})
+        for file in second["evidence"].values():
+            file["path"] = file["path"].replace("receipt-", "receipt-2-")
+        schedule["evidence_refs"].append(second["evidence"]["response"]["path"])
+        schedule["delivery_receipts"] = [first, second]
+        item = copy.deepcopy(schedule["objects"][0])
+        item.update(object_id=oid, chain_object=caip)
+        item["events"][0]["log"] = 8
+        item["events"][1].update(tx=tx, block=block, block_hash=block_hash, time=time, log=second_log)
+        schedule["objects"].append(item)
+
+        certificate["object_ids"].append(oid)
+        certificate["references"].append(oid)
+        bindings = certificate["title_bindings"]
+        bindings.append(dict(bindings[0], object_id=oid, transfer_transaction=tx, block_number=block))
+        paths = certificate["events"][4]["custody_paths"]
+        paths.append(dict(paths[0], object_id=oid))
+        rows["object-record.json"]["payload"]["title_binding"] = copy.deepcopy(bindings[0])
+        work = load_fixture("object-record.json")
+        work["payload"].update(record_id=oid, object_id=oid, subject_id=oid,
+                               title="Example Work #2", title_binding=copy.deepcopy(bindings[1]))
+        work["payload"]["chain_identity"].update(
+            caip19=caip, token_id="2", acquisition_transaction=tx, custody_block=block,
+            custody_receipt_transaction=tx, custody_receipt_block=block, custody_receipt_log=second_log,
+        )
+        prefix = self.vocabularies["subject_domain_prefix"]
+        work["envelope"]["subjectId"] = "0x" + keccak256(f"{prefix}.work_description.v1:{oid}".encode()).hex()
+        rows["second-work.json"] = work
+
+        entry = load_fixture("purchase-register-lot.json")
+        first_event = entry.pop("receipt_event")
+        entry.update(
+            accession_lot_id=lot["record_id"], object_count=2,
+            acquisition_authorization_record=authorization["record_id"],
+            accession_certificate_record=certificate["record_id"],
+            receipt_events=[first_event, dict(first_event, token_id=2, transaction_hash=tx,
+                                              block_number=block, block_time=time, log_index=second_log)],
+        )
+        entry["custody"]["token_count"] = 2
+        return rows, entry
+
+    def validate_split_chain(self, rows: dict) -> list[str]:
+        temporary, records = self.make_purchase_chain()
+        self.addCleanup(temporary.cleanup)
+        for name, record in rows.items():
+            (records / name).write_text(json.dumps(reseal(record)), encoding="utf-8")
+        return validate_records(Path(temporary.name))
+
+    def test_split_purchase_accepts_repeated_log_numbers_in_different_blocks(self) -> None:
+        for index in (0, 1):
+            with self.subTest(second_log=index):
+                rows, entry = self.split_purchase(index)
+                self.assertEqual([], self.validate_split_chain(rows))
+                register = load_json(REPO_ROOT / "records/accessions/register.json")
+                register["lots"] = [entry]
+                self.assertEqual([], self.schema_errors(REGISTER_SCHEMA_URI, register))
+                auth = rows["acquisition-authorization.json"]["payload"]
+                self.assertEqual([], validate_register_purchase_lots([("register", register)], [("auth", auth)]))
+
+    def test_split_purchase_accepts_distinct_logs_in_one_block(self) -> None:
+        rows, _ = self.split_purchase(second_log=1)
+        schedule = rows["accession-lot.json"]["payload"]["provenance_schedule"]
+        first, second = schedule["delivery_receipts"]
+        for field in ("block_number", "block_time", "block_hash"):
+            second[field] = first[field]
+        block = first["block_number"]
+        time = first["block_time"]
+        schedule["objects"][1]["events"][1].update(block=block, time=time, block_hash=first["block_hash"])
+        auth = rows["acquisition-authorization.json"]["payload"]
+        auth["custody_receipts"][1].update(block_number=block, block_time=time)
+        rows["accession.json"]["payload"]["title_bindings"][1]["block_number"] = block
+        work = rows["second-work.json"]["payload"]
+        work["title_binding"]["block_number"] = block
+        work["chain_identity"].update(custody_block=block, custody_receipt_block=block)
+        self.assertEqual([], self.validate_split_chain(rows))
+
+    def test_split_schedule_is_only_for_purchase_lots(self) -> None:
+        rows, _ = self.split_purchase()
+        lot = rows["accession-lot.json"]["payload"]
+        schedule = lot["provenance_schedule"]
+        standalone = dict(schedule, **{"$schema": "transaction-provenance.schema.json"})
+        self.assertTrue(self.schema_errors("https://6529.network/museum/schemas/transaction-provenance/v1", standalone))
+        lot["acquisition_method"] = "gift"
+        self.assertTrue(self.validate_split_chain(rows))
+
+    def test_split_purchase_rejects_duplicate_logs_and_incomplete_receipts(self) -> None:
+        rows, entry = self.split_purchase()
+        authorization = rows["acquisition-authorization.json"]["payload"]
+        schedule = rows["accession-lot.json"]["payload"]["provenance_schedule"]
+        first = authorization["custody_receipts"][0]
+        self.assertEqual([], validate_provenance_schedule(schedule))
+        self.assertEqual([], validate_acquisition_authorization(authorization))
+        matched = copy.deepcopy(authorization)
+        buyer_logs = matched["consideration"]["payment_transaction"]["transfer_logs"]
+        buyer_logs[1]["log_index"] = buyer_logs[0]["log_index"]
+        self.assertTrue(validate_acquisition_authorization(matched))
+        for field in ("transaction_hash", "block_number"):
+            with self.subTest(field=field):
+                candidate = copy.deepcopy(authorization)
+                candidate["custody_receipts"][1][field] = first[field]
+                self.assertTrue(validate_acquisition_authorization(candidate))
+        for field in ("transaction_hash", "block_hash", "block_number", "log_indices"):
+            with self.subTest(field=field):
+                candidate = copy.deepcopy(schedule)
+                a, b = candidate["delivery_receipts"]
+                b[field] = a[field]
+                self.assertTrue(validate_provenance_schedule(candidate))
+        for change in ("missing", "token", "log", "duplicate"):
+            with self.subTest(register=change):
+                candidate = copy.deepcopy(entry)
+                events = candidate["receipt_events"]
+                if change == "missing":
+                    events.pop()
+                elif change == "duplicate":
+                    events[1] = events[0]
+                elif change == "token":
+                    events[1]["token_id"] = 1
+                else:
+                    events[1]["log_index"] = 1
+                self.assertTrue(validate_register_purchase_lots(
+                    [("register", {"lots": [candidate]})], [("auth", authorization)],
+                ))
+
+    def test_two_assets_in_one_receipt_require_distinct_logs(self) -> None:
+        for index in (0, 1):
+            with self.subTest(second_log=index):
+                rows, _ = self.split_purchase(index)
+                authorization = rows["acquisition-authorization.json"]["payload"]
+                receipts = authorization["custody_receipts"]
+                receipts[0]["transfer_count"] = 2
+                receipts[0]["logs"].extend(receipts.pop()["logs"])
+                schedule = rows["accession-lot.json"]["payload"]["provenance_schedule"]
+                first, second = schedule.pop("delivery_receipts")
+                first["log_indices"].update(second["log_indices"])
+                first["transfer_count"] = 2
+                schedule["common_receipt"] = first
+                a, b = schedule["objects"]
+                b["events"][1] = dict(a["events"][1], log=index)
+                authorization_issues = validate_acquisition_authorization(authorization)
+                schedule_issues = validate_provenance_schedule(schedule)
+                if index == 0:
+                    self.assertTrue(authorization_issues)
+                    self.assertTrue(schedule_issues)
+                else:
+                    self.assertEqual([], authorization_issues)
+                    self.assertEqual([], schedule_issues)
+
+    def test_payment_and_delivery_in_one_block_require_ordered_logs(self) -> None:
+        rows, _ = self.split_purchase()
+        auth = rows["acquisition-authorization.json"]["payload"]
+        payment = auth["consideration"]["payment_transaction"]
+        first = auth["custody_receipts"][0]
+        payment.update(block_number=first["block_number"], block_time=first["block_time"])
+        for delivery_log, valid in ((7, False), (6, False), (9, True)):
+            with self.subTest(delivery_log=delivery_log):
+                first["logs"][0]["log_index"] = delivery_log
+                auth["assets"][0]["custody_receipt_log"] = delivery_log
+                issues = validate_acquisition_authorization(auth)
+                self.assertEqual(not issues, valid, issues)
+
+    def test_split_purchase_checks_payment_and_title_evidence(self) -> None:
+        for field, value in (("block", 12345601), ("time", "2026-07-27T00:00:12Z"),
+                             ("block_hash", "0x" + "5" * 64), ("receipt_status", "0x0")):
+            with self.subTest(field=field):
+                rows, _ = self.split_purchase()
+                schedule = rows["accession-lot.json"]["payload"]["provenance_schedule"]
+                schedule["objects"][1]["events"][0][field] = value
+                issues = self.validate_split_chain(rows)
+                self.assertTrue(any("payment block evidence" in issue for issue in issues), issues)
+        rows, _ = self.split_purchase()
+        rows["second-work.json"]["payload"]["title_binding"]["instrument_sha256"] = "sha256:" + "e" * 64
+        issues = self.validate_split_chain(rows)
+        self.assertTrue(any("title instrument digest" in issue for issue in issues), issues)
+
+    def test_split_purchase_rejects_title_or_identity_from_the_other_delivery(self) -> None:
+        for target in ("certificate", "work", "identity"):
+            with self.subTest(target=target):
+                rows, _ = self.split_purchase()
+                certificate = rows["accession.json"]["payload"]
+                work = rows["second-work.json"]["payload"]
+                first_tx = certificate["title_bindings"][0]["transfer_transaction"]
+                if target == "certificate":
+                    certificate["title_bindings"][1]["transfer_transaction"] = first_tx
+                elif target == "work":
+                    work["title_binding"]["transfer_transaction"] = first_tx
+                else:
+                    work["chain_identity"]["custody_receipt_transaction"] = first_tx
+                issues = self.validate_split_chain(rows)
+                self.assertTrue(any("custody receipt" in issue for issue in issues), issues)
 
     def test_purchase_chain_rejects_unresolved_authorization_and_gift_credit(self) -> None:
         temporary, records = self.make_purchase_chain()

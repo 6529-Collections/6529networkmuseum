@@ -1539,6 +1539,10 @@ def _lower_address(value: Any) -> str | None:
     return value.lower() if isinstance(value, str) else None
 
 
+def _receipt_rows(value: Any) -> list[dict[str, Any]]:
+    return [row for row in value if isinstance(row, dict)] if isinstance(value, list) else []
+
+
 def validate_acquisition_authorization(payload: dict[str, Any]) -> list[str]:
     """Enforce purchase-authorization invariants that JSON Schema cannot project.
 
@@ -1557,7 +1561,6 @@ def validate_acquisition_authorization(payload: dict[str, Any]) -> list[str]:
         ("object_id", lambda asset: asset.get("object_id")),
         ("caip19", lambda asset: asset.get("caip19", "").lower() if isinstance(asset.get("caip19"), str) else None),
         ("contract+token_id", lambda asset: (_lower_address(asset.get("contract")), asset.get("token_id"))),
-        ("custody_receipt_log", lambda asset: asset.get("custody_receipt_log")),
     )
     for projection_label, projection in projections:
         values = [frozen_projection(projection(asset)) for asset in assets]
@@ -1595,6 +1598,8 @@ def validate_acquisition_authorization(payload: dict[str, Any]) -> list[str]:
             issues.append(f"{label}.consideration.payment_transaction.transfer_logs must be absent for seller_direct_delivery")
     elif sorted(frozen_projection(log.get("object_id")) for log in transfer_logs) != object_ids:
         issues.append(f"{label}.consideration.payment_transaction.transfer_logs must cover every asset exactly once")
+    if len({frozen_projection(log.get("log_index")) for log in transfer_logs}) != len(transfer_logs):
+        issues.append(f"{label}.consideration.payment_transaction contains duplicate transfer log indices")
     for index, log in enumerate(transfer_logs):
         if log.get("from_party") != "seller":
             issues.append(f"{label}.consideration.payment_transaction.transfer_logs[{index}].from_party must be the seller")
@@ -1605,7 +1610,32 @@ def validate_acquisition_authorization(payload: dict[str, Any]) -> list[str]:
     receipts = [item for item in receipts if isinstance(item, dict)] if isinstance(receipts, list) else []
     if sum(item.get("transfer_count", 0) for item in receipts if isinstance(item.get("transfer_count"), int)) != len(assets):
         issues.append(f"{label}.custody_receipts transfer counts must equal assets.length")
-    receipt_logs = [log for item in receipts for log in item.get("logs", []) if isinstance(log, dict)]
+    receipt_logs = [log for item in receipts for log in _receipt_rows(item.get("logs"))]
+    last_payment_log = max(
+        (log["log_index"] for log in transfer_logs if isinstance(log.get("log_index"), int)),
+        default=-1,
+    )
+    seen_transactions = set()
+    seen_positions = set()
+    for receipt in receipts:
+        tx = _lower_address(receipt.get("transaction_hash"))
+        if tx in seen_transactions:
+            issues.append(f"{label}.custody_receipts contains duplicate transaction_hash")
+        seen_transactions.add(tx)
+        logs = _receipt_rows(receipt.get("logs"))
+        if not logs or receipt.get("transfer_count") != len(logs):
+            issues.append(f"{label}.custody_receipts transfer counts must match each receipt's logs")
+        for log in logs:
+            if (
+                receipt.get("block_number") == payment.get("block_number")
+                and isinstance(log.get("log_index"), int)
+                and log["log_index"] <= last_payment_log
+            ):
+                issues.append(f"{label}: custody logs in the payment block must follow all payment transfers")
+            position = frozen_projection((receipt.get("block_number"), log.get("log_index")))
+            if position in seen_positions:
+                issues.append(f"{label}.assets contains duplicate custody_receipt_log in the same block")
+            seen_positions.add(position)
     expected_logs = sorted(frozen_projection((asset.get("object_id"), asset.get("custody_receipt_log"))) for asset in assets)
     actual_logs = sorted(frozen_projection((log.get("object_id"), log.get("log_index"))) for log in receipt_logs)
     if actual_logs != expected_logs:
@@ -1664,7 +1694,93 @@ def validate_acquisition_authorization(payload: dict[str, Any]) -> list[str]:
     return issues
 
 
-def validate_purchase_provenance_joins(payloads: Iterable[tuple[str, dict[str, Any]]]) -> list[str]:
+def validate_split_purchase_title(
+    payload: dict[str, Any], rows: list[tuple[str, dict[str, Any]]], *, require_complete: bool = False
+) -> list[str]:
+    """Match each object's title and chain evidence to its own delivery."""
+    receipts = _receipt_rows(payload.get("custody_receipts"))
+    if len(receipts) < 2:
+        return []
+    lot_id = payload.get("subject_id")
+    assets = {a["object_id"]: a for a in _receipt_rows(payload.get("assets")) if isinstance(a.get("object_id"), str)}
+    deliveries = {
+        log["object_id"]: receipt
+        for receipt in receipts
+        for log in _receipt_rows(receipt.get("logs"))
+        if isinstance(log.get("object_id"), str)
+    }
+    issues: list[str] = []
+
+    title_digests: dict[str, str] = {}
+
+    def check_binding(label: str, binding: dict[str, Any]) -> None:
+        oid = binding.get("object_id")
+        receipt = deliveries.get(oid) if isinstance(oid, str) else None
+        digest = binding.get("instrument_sha256")
+        if isinstance(oid, str) and isinstance(digest, str) and title_digests.setdefault(oid, digest) != digest:
+            issues.append(f"{label}: title instrument digest for {oid} must agree across the certificate and work")
+        if not receipt or (
+            _lower_address(binding.get("transfer_transaction")) != _lower_address(receipt.get("transaction_hash"))
+            or binding.get("block_number") != receipt.get("block_number")
+            or any(_lower_address(binding.get(key)) != _lower_address(receipt.get(key)) for key in ("from", "to"))
+        ):
+            issues.append(f"{label}: title binding for {oid} must match its custody receipt")
+
+    references = payload.get("references") if isinstance(payload.get("references"), list) else []
+    certificate_found = False
+    works: set[str] = set()
+    for path, record in rows:
+        if record.get("record_type") == "ACCESSION" and record.get("accession_number") == lot_id:
+            certificate_found = True
+            if record.get("acquisition_method") != "purchase" or record.get("record_id") not in references:
+                issues.append(f"{path}: split purchase authorization must reference its purchase certificate")
+            bindings = _receipt_rows(record.get("title_bindings"))
+            if sorted(frozen_projection(b.get("object_id")) for b in bindings) != sorted(map(frozen_projection, assets)):
+                issues.append(f"{path}: title bindings must cover every purchase asset exactly once")
+            for binding in bindings:
+                check_binding(path, binding)
+            for event in _receipt_rows(record.get("events")):
+                if event.get("event_type") != "custody_receipt":
+                    continue
+                for route in _receipt_rows(event.get("custody_paths")):
+                    oid = route.get("object_id")
+                    receipt = deliveries.get(oid) if isinstance(oid, str) else None
+                    if not receipt or any(_lower_address(route.get(k)) != _lower_address(receipt.get(k)) for k in ("from", "to")):
+                        issues.append(f"{path}: custody path for {oid} must match its custody receipt")
+        if record.get("record_type") != "WORK_DESCRIPTION" or record.get("accession_lot_id") != lot_id:
+            continue
+        oid = record.get("object_id")
+        if not isinstance(oid, str) or oid not in deliveries or oid not in assets:
+            issues.append(f"{path}: work {oid} has no purchase asset and custody receipt pair")
+            continue
+        works.add(oid)
+        receipt = deliveries[oid]
+        asset = assets[oid]
+        binding = record.get("title_binding")
+        if not isinstance(binding, dict) or binding.get("object_id") != oid:
+            issues.append(f"{path}: title binding must identify the object on the custody receipt")
+        else:
+            check_binding(path, binding)
+        chain = record.get("chain_identity")
+        if not isinstance(chain, dict) or (
+            any(_lower_address(chain.get(k)) != _lower_address(receipt.get("transaction_hash"))
+                for k in ("acquisition_transaction", "custody_receipt_transaction"))
+            or chain.get("custody_receipt_block") != receipt.get("block_number")
+            or chain.get("custody_receipt_log") != asset.get("custody_receipt_log")
+            or chain.get("token_id") != asset.get("token_id")
+            or any(_lower_address(chain.get(k)) != _lower_address(asset.get(k)) for k in ("caip19", "contract"))
+        ):
+            issues.append(f"{path}: chain_identity for {oid} must match its purchase asset and custody receipt")
+    boundary = payload.get("completion_boundary")
+    if require_complete and isinstance(boundary, dict) and boundary.get("accession_status") == "complete":
+        if not certificate_found:
+            issues.append(f"{lot_id}: complete split purchase requires an accession certificate")
+        for oid in sorted(assets.keys() - works):
+            issues.append(f"{lot_id}: complete split purchase requires a work description for {oid}")
+    return issues
+
+
+def validate_purchase_provenance_joins(payloads: Iterable[tuple[str, dict[str, Any]]], *, require_complete: bool = False) -> list[str]:
     """Join each purchase authorization to its accession lot's provenance schedule.
 
     ACQUISITION_AUTHORIZATION names a private seller by role only. The seller's
@@ -1673,7 +1789,7 @@ def validate_purchase_provenance_joins(payloads: Iterable[tuple[str, dict[str, A
     every asset, the purchase transfer from a distinct seller address to the
     executing agent and the Museum receipt from the agent to Museum custody, in
     that order. Every custody receipt must also deliver to the lot's Museum
-    custody address (``common_receipt.museum_custody_address``).
+    custody address.
     """
     rows = [(relative, payload) for relative, payload in payloads if isinstance(payload, dict)]
     lots = {
@@ -1699,7 +1815,33 @@ def validate_purchase_provenance_joins(payloads: Iterable[tuple[str, dict[str, A
         payment_hash = _lower_address(payment.get("transaction_hash"))
         receipts = [item for item in payload.get("custody_receipts", []) if isinstance(item, dict)] if isinstance(payload.get("custody_receipts"), list) else []
         museum_addresses = {_lower_address(item.get("to")) for item in receipts} - {None}
-        common_receipt = schedule.get("common_receipt") if isinstance(schedule.get("common_receipt"), dict) else {}
+        deliveries = _receipt_rows(schedule.get("delivery_receipts"))
+        if len(receipts) > 1 or "delivery_receipts" in schedule:
+            issues.extend(validate_split_purchase_title(payload, rows, require_complete=require_complete))
+            if lot.get("acquisition_authorization_record") != payload.get("record_id"):
+                issues.append(f"{relative}: lot must identify its split purchase authorization")
+            authorized = {_lower_address(r.get("transaction_hash")): r for r in receipts}
+            if set(authorized) != {_lower_address(r.get("transaction_hash")) for r in deliveries}:
+                issues.append(f"{relative}: delivery_receipts must cover the authorized transactions")
+            for delivery in deliveries:
+                source = authorized.get(_lower_address(delivery.get("transaction_hash")))
+                if source is None:
+                    continue
+                logs = {str(log.get("object_id")): log.get("log_index") for log in _receipt_rows(source.get("logs"))}
+                fields = ("block_number", "block_time", "receipt_status", "transfer_count")
+                if (
+                    any(delivery.get(field) != source.get(field) for field in fields)
+                    or _lower_address(delivery.get("transaction_from")) != _lower_address(source.get("from"))
+                    or delivery.get("log_indices") != logs
+                ):
+                    issues.append(f"{relative}: delivery_receipts must agree with authorized receipt evidence")
+            assets = {str(a.get("object_id")): _lower_address(a.get("caip19")) for a in _receipt_rows(payload.get("assets"))}
+            tokens = {str(o.get("object_id")): _lower_address(o.get("chain_object")) for o in _receipt_rows(schedule.get("objects"))}
+            if tokens != assets or not isinstance(lot.get("object_ids"), list) or set(map(str, lot["object_ids"])) != set(assets):
+                issues.append(f"{relative}: delivery_receipts must cover exactly the authorized lot objects and tokens")
+        common_receipt = deliveries[0] if deliveries else schedule.get("common_receipt")
+        if not isinstance(common_receipt, dict):
+            common_receipt = {}
         custody_address = _lower_address(common_receipt.get("museum_custody_address"))
         if custody_address is None:
             issues.append(f"{relative}: the {seller.get('provenance_record_id')} provenance schedule must name the Museum custody address")
@@ -1711,6 +1853,10 @@ def validate_purchase_provenance_joins(payloads: Iterable[tuple[str, dict[str, A
             if isinstance(item, dict) and isinstance(item.get("events"), list):
                 events_by_object[item.get("object_id")] = [event for event in item["events"] if isinstance(event, dict)]
         purchase_positions: dict[Any, int] = {}
+        payment_block_hashes = {
+            _lower_address(delivery.get("block_hash"))
+            for delivery in deliveries if delivery.get("block_number") == payment.get("block_number")
+        }
         for log in payment.get("transfer_logs", []) if isinstance(payment.get("transfer_logs"), list) else []:
             if not isinstance(log, dict):
                 continue
@@ -1726,6 +1872,16 @@ def validate_purchase_provenance_joins(payloads: Iterable[tuple[str, dict[str, A
                 continue
             position, event = matches[0]
             purchase_positions[object_id] = position
+            if deliveries:
+                payment_block_hashes.add(_lower_address(event.get("block_hash")))
+                if (
+                    event.get("block") != payment.get("block_number")
+                    or event.get("time") != payment.get("block_time")
+                    or event.get("receipt_status") != payment.get("receipt_status")
+                    or len(payment_block_hashes) != 1
+                    or None in payment_block_hashes
+                ):
+                    issues.append(f"{relative}: purchase transfer of {object_id} has inconsistent payment block evidence")
             if _lower_address(event.get("to")) != agent_address:
                 issues.append(f"{relative}: the provenance schedule's purchase transfer of {object_id} must run to the executing agent")
             sender = _lower_address(event.get("from"))
@@ -1764,6 +1920,36 @@ def validate_purchase_provenance_joins(payloads: Iterable[tuple[str, dict[str, A
                     issues.append(f"{relative}: the provenance schedule's Museum receipt of {object_id} must run from the executing agent to Museum custody")
                 if object_id in purchase_positions and position <= purchase_positions[object_id]:
                     issues.append(f"{relative}: the provenance schedule must place the purchase of {object_id} before its Museum receipt")
+    return issues
+
+
+def _validate_register_deliveries(
+    label: str, lot: dict[str, Any], receipts: list[dict[str, Any]], assets: list[dict[str, Any]]
+) -> list[str]:
+    """Each register row represents one transferred token, including in a batch."""
+    issues = []
+    tokens = {str(a.get("object_id")): str(a.get("token_id")) for a in _receipt_rows(assets)}
+    expected = {
+        (_lower_address(r.get("transaction_hash")), frozen_projection(log.get("log_index"))): (r, tokens.get(str(log.get("object_id"))))
+        for r in receipts for log in _receipt_rows(r.get("logs"))
+    }
+    custody = lot.get("custody") if isinstance(lot.get("custody"), dict) else {}
+    for event in _receipt_rows(lot.get("receipt_events")):
+        key = (_lower_address(event.get("transaction_hash")), frozen_projection(event.get("log_index")))
+        match = expected.pop(key, None)
+        if match is None:
+            issues.append(f"{label} receipt_events contains an unknown or duplicate transfer")
+            continue
+        receipt, token = match
+        if (
+            str(event.get("token_id")) != token or event.get("transfer_count") != 1
+            or any(event.get(k) != receipt.get(k) for k in ("block_number", "block_time", "receipt_status"))
+            or any(_lower_address(event.get(k)) != _lower_address(receipt.get(k)) for k in ("from", "to"))
+            or _lower_address(custody.get("address")) != _lower_address(receipt.get("to"))
+        ):
+            issues.append(f"{label} receipt_events must match each authorized token and custody receipt")
+    if expected or "receipt_event" in lot:
+        issues.append(f"{label} receipt_events must cover every authorized transfer exactly once")
     return issues
 
 
@@ -1818,6 +2004,9 @@ def validate_register_purchase_lots(
                 issues.append(f"{label} consideration_summary.payment_transaction must equal its authorization's payment transaction")
             receipt = lot.get("receipt_event") if isinstance(lot.get("receipt_event"), dict) else {}
             receipts = [item for item in authorization.get("custody_receipts", []) if isinstance(item, dict)] if isinstance(authorization.get("custody_receipts"), list) else []
+            if len(receipts) > 1 or "receipt_events" in lot:
+                issues.extend(_validate_register_deliveries(label, lot, receipts, assets))
+                continue
             matches = [item for item in receipts if _lower_address(item.get("transaction_hash")) == _lower_address(receipt.get("transaction_hash"))]
             if len(matches) != 1:
                 issues.append(f"{label} receipt_event must name exactly one of its authorization's custody receipts")
@@ -1907,7 +2096,7 @@ def validate_provenance_schedule(schedule: dict[str, Any]) -> list[str]:
     issues: list[str] = []
     common = schedule.get("common_receipt")
     objects = schedule.get("objects")
-    if not isinstance(common, dict) or not isinstance(objects, list) or not all(isinstance(item, dict) for item in objects):
+    if not isinstance(objects, list) or not all(isinstance(item, dict) for item in objects):
         return ["transaction provenance common_receipt and objects must be present"]
     object_ids = [item.get("object_id") for item in objects]
     chain_objects = [item.get("chain_object", "").lower() if isinstance(item.get("chain_object"), str) else None for item in objects]
@@ -1915,6 +2104,53 @@ def validate_provenance_schedule(schedule: dict[str, Any]) -> list[str]:
         issues.append("transaction provenance objects contains duplicate object_id")
     if len(chain_objects) != len(set(chain_objects)):
         issues.append("transaction provenance objects contains duplicate chain_object")
+    if "delivery_receipts" not in schedule:
+        if not isinstance(common, dict):
+            return issues + ["transaction provenance common_receipt and objects must be present"]
+        return issues + _validate_receipt_projection(common, objects)
+
+    deliveries = _receipt_rows(schedule["delivery_receipts"])
+    if "common_receipt" in schedule or len(deliveries) < 2 or deliveries != schedule["delivery_receipts"]:
+        return issues + ["transaction provenance requires either common_receipt or at least two delivery_receipts"]
+    if len({_lower_address(r.get("transaction_hash")) for r in deliveries}) != len(deliveries):
+        issues.append("transaction provenance delivery_receipts contains duplicate transaction_hash")
+    if len({_lower_address(r.get("museum_custody_address")) for r in deliveries}) != 1:
+        issues.append("transaction provenance delivery_receipts must use one Museum custody address")
+
+    remaining = {str(item.get("object_id")): item for item in objects}
+    positions = set()
+    blocks = {}
+    heights = {}
+    for receipt in deliveries:
+        height = frozen_projection(receipt.get("block_number"))
+        block = _lower_address(receipt.get("block_hash"))
+        evidence = (block, receipt.get("block_time"))
+        if blocks.setdefault(height, evidence) != evidence or heights.setdefault(block, height) != height:
+            issues.append("transaction provenance delivery_receipts contains inconsistent block evidence")
+        logs = receipt.get("log_indices")
+        if not isinstance(logs, dict) or not logs:
+            issues.append("transaction provenance each delivery must identify its logs")
+            continue
+        group = []
+        for key, index in logs.items():
+            item = remaining.pop(key, None)
+            if item is None:
+                issues.append(f"transaction provenance delivery_receipts contains duplicate or unknown object {key}")
+            else:
+                group.append(item)
+            position = (height, frozen_projection(index))
+            if position in positions:
+                issues.append("transaction provenance museum_receipt log indices must be unique within a block")
+            positions.add(position)
+        issues.extend(_validate_receipt_projection(receipt, group))
+    if remaining:
+        issues.append("transaction provenance delivery_receipts must cover every object exactly once")
+    return issues
+
+
+def _validate_receipt_projection(common: dict[str, Any], objects: list[dict[str, Any]]) -> list[str]:
+    issues = []
+    object_ids = [item.get("object_id") for item in objects]
     if common.get("transfer_count") != len(objects):
         issues.append("transaction provenance common_receipt.transfer_count must equal objects.length")
     log_indices = common.get("log_indices")
@@ -4000,7 +4236,8 @@ def validate_records(root: Path) -> list[str]:
                         issues.append(f"{relative}: supersedes must point to the same record_type")
     issues.extend(
         validate_purchase_provenance_joins(
-            (path.relative_to(root).as_posix(), payload) for path, _record, payload in records if isinstance(payload, dict)
+            ((path.relative_to(root).as_posix(), payload) for path, _record, payload in records if isinstance(payload, dict)),
+            require_complete=True,
         )
     )
     issues.extend(
