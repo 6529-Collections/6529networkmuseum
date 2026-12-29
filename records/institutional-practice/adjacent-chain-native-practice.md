@@ -2,9 +2,9 @@
 
 - **Status:** public scholarship
 - **Institutional author:** 6529 Network Museum
-- **Version:** 1.0.0
+- **Version:** 1.1.0
 - **Publication date:** 2026-08-04
-- **Research cutoff:** 2026-08-04
+- **Research cutoff:** 2026-08-04, with an AB5D addendum on 2026-12-29
 - **Research apparatus:** [source register](source-register.md) ·
   [deterministic source inventory](../../docs/institutional-source-inventory.json)
 
@@ -36,6 +36,7 @@ its curatorial position.
 |---|---|---|
 | Feral File | Online gallery, exhibition and commissioning body, digital-art platform, technology company | Exhibition/object/protocol layers; not public accession or conservation authority |
 | Art Blocks | Generative-art protocol, creator platform, marketplace, white-label infrastructure | Deterministic technical identity; not complete preservation, title, or rights |
+| AB5D | Collector-led archive of the first 500 Art Blocks projects | Publishing the reader alongside its index lets a future visitor recover the means of browsing the catalogue. |
 | Bright Moments | Gallery, live-minting producer, event program, community DAO | Event and participation records; not collection governance |
 | Verse | Marketplace, sales infrastructure, gallery and exhibition host | Named selection and contract boundaries; not provenance or preservation authority |
 | DAM | Online digital-art resource associated with DAM Projects GmbH | Artist histories and scholarly publication; not an open public collection |
@@ -138,6 +139,22 @@ conclusion that preservation is complete.
 | [GraphQL reference](https://docs.artblocks.io/developer/graphql/) | Not shown | 4 August 2026 | Queryable protocol entities |
 | [“PostParams”](https://docs.artblocks.io/protocol/postparams/) | Not shown | 4 August 2026 | Mutable parameters and live-data behavior |
 | [“NFT Metadata Storage at Art Blocks”](https://docs.artblocks.io/protocol/on-chain-storage/) | Not shown | 4 August 2026 | Storage design and stated continuity limitations |
+
+### AB5D
+
+What would a visitor see if the archive’s website disappeared? AB5D preserved a way to browse the first 500 Art Blocks projects alongside the catalogue itself. Version 1 of its [Ethereum publication](https://ab5d.xyz/api/onchain/deployment) stores three files together through Art Blocks’ ABX FS. The reader (`index.html`) opens the index (`data/museum.json`). A [manifest](https://ab5d.xyz/api/onchain/manifest) identifies the records the archive describes. A future conservator can recover the interface through which readers encountered the collection.
+
+AB5D coordinator maxand98 [proposed this example](https://github.com/6529-Collections/6529networkmuseum/issues/119). At Ethereum block 26,710,549, david-6529 [retrieved all three files](https://github.com/6529-Collections/6529networkmuseum/issues/119#issuecomment-8078720918) and identified `ab500dao.eth` as the custodian of the publication token, `eip155:1/erc721:0xc877fd80b39f2ecf7e6a6d69651cdfaf3d6f36b9/0`. The version 1 root is `0x9e21ce6362ccb61563b32b2b1a1b3661f979099c86c70dd4b690c9788ead5a12`. The canonical manifest, with its two commitment fields removed, has SHA-256 digest `a12f29cacb490a7fe86ffef4b347b7404cdea2bda8d41f719472e7c7db3197ec`.
+
+The retrieval leaves two questions open. Does the reader still run in a given browser? Can a visitor recover each artwork and its dependencies? The Museum should test both separately. Custody also tells us little about who edits the archive. [AB5D’s account of its governance](https://ab5d.xyz/about/who/) places decisions with its founder and editors.
+
+#### Source notes
+
+| Source | Page date | Read | Evidence |
+|---|---|---|---|
+| AB5D deployment and manifest | Deployment updated 4 December 2026 | 29 December 2026 | Publication files and commitments |
+| AB5D governance | 6 December 2026 | 29 December 2026 | Editorial authority |
+| Museum issue #119 and independent retrieval | 5 and 25 December 2026 | 29 December 2026 | Contributor proposal and version 1 retrieval |
 
 ### Bright Moments
 
@@ -416,6 +433,8 @@ convert participation into title. A token can identify an edition; it cannot
 carry the whole work’s rights, runtime, or institutional memory.
 
 ## Revision history
+
+- 1.1.0 (29 December 2026). Added the AB5D case proposed by maxand98, with independent retrieval evidence from david-6529.
 
 - `1.0.0` — 2026-08-04: initial classified study of chain-native platforms,
   archives, festivals, communities, virtual presentation systems,

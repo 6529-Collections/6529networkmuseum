@@ -2,7 +2,7 @@
 
 ## Purpose
 
-GitHub is the Museum's transitional publication and review layer. The repository must remain portable to content-addressed storage and to an append-only on-chain registry without changing the meaning of a record.
+The Museum reviews records on GitHub and publishes them through 6529 Provenance on Ethereum. The repository must remain portable to content-addressed storage and to an append-only on-chain registry without changing the meaning of a record.
 
 ## Five record domains
 
@@ -70,6 +70,14 @@ Published facts are not deleted or overwritten without lineage. A correction is 
 - leaves immutable source material intact.
 
 Current-view indexes may point to the newest record, but they do not erase history.
+
+## How to verify a published record
+
+The Museum leaves its off-chain record envelopes unsigned by design. Zero values in `signatureScheme` and `signatureHash.digest` mean the envelope carries no individual signature. Recomputing `contentHash` lets you check the contents. Anyone can compute that digest, so it cannot tell you who approved the record.
+
+1. Check the pull request and commit history for the contributor, review and merge decision. Where a record cites a governance decision or a signed instrument, check that evidence separately.
+2. Find the subject and version in the [Museum’s Ethereum registry](../README.md) using the [catalogue mapping](catalogue-model.md#mapping-to-6529-provenance). The registry entry identifies the version the Museum’s publisher submitted. A merge alone leaves publication unconfirmed.
+3. Retrieve that version using its IPFS address and check the published file against the digest in the registry. The registry digest applies to the published file. The envelope’s `contentHash` covers the content inside the envelope.
 
 ## Release commitments
 

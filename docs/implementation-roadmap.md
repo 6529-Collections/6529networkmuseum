@@ -1092,3 +1092,11 @@ change: the register is the same at both commits.
 ## 16 December 2026 • Registry publication
 
 Prepare a single second release against the first sealed catalogue. See the [publication ledger](../notes/wip/orchestration-ledger.md#16-december-2026--combined-second-release) for its scope and remaining checks.
+
+## 29 December 2026 • Archive recovery and record verification
+
+The adjacent practice study now covers recovery of the AB5D reader and index. The record model distinguishes review on GitHub from publication through 6529 Provenance. Check the revised essay in the next publication review.
+
+## 29 December 2026 • Community research
+
+The Museum checked the script for *Themes and Variations* against the archived segments and added a dated count of addresses holding Squiggles. The working notes retain contributions from SonOfLasG and maxand98 on Terraforms, Chromie Squiggle, Summer Wagner and the Mneme gift. The Terraforms acquisition still needs reconciliation. The [standalone artwork motion](../notes/wip/2026-12-29-standalone-artwork-motion.md) awaits a vote. Existing gift rules remain in force.

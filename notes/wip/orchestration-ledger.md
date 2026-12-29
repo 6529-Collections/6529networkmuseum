@@ -2,6 +2,26 @@
 
 This append-oriented log preserves work state across task compaction and agent handoff. It is operational memory, not adopted policy.
 
+## 2026-12-14: Chromie Squiggle script notes and display and custody projects
+
+Contributor maxand98 (ab5d.xyz) submits notes for the Chromie Squiggle study and series essay under `notes/wip/2026-12-14-chromie-squiggle-contribution/`: six script notes checked against the stored script and Art Blocks' features for all 10,000 tokens, SquiggleDAO's Display Station and Artist Box, a sourced chronology and a rights note. No Museum record is changed. Maintainers decide what, if anything, moves into the study or the essay; the comparison token #1739 is held by ab5d.xyz and is not offered to the Museum.
+
+## 2026-12-18: Summer Wagner exhibitions, collections and film title
+
+Contributor maxand98 submits notes for the Summer Wagner artist study under `notes/wip/2026-12-18-summer-wagner-contribution/`: five sourced additions (Paris Photo 2026, the Mneme Foundation gift to LACMA, Arab Bank Switzerland's *Sacred Heart* (2022), the Los Angeles solo print exhibition of 29 August 2024, and the later title *Little Lantern*) and a wording question on her degree at Biola, each tied to the study's current text, with a sourced chronology. No Museum record is changed. Maintainers decide what, if anything, moves into the study.
+
+## 2026-12-27: *Themes and Variations* #210 archived script notes and token-hash correction
+
+Contributor maxand98 submits `notes/wip/2026-12-27-themes-and-variations-script-notes/` documenting static and runtime verification of the 11-segment archived script (`evidence/vera-molnar-210-technical/derived/scripts/`, SHA-256 `d7799751c1017efe9de352cd73c969893fd7757fc9e58d468ebe9c2b1a9f3f42`) and surgical factual corrections to the three living accession public pages in `records/accessions/6529NM.2026.003/public/` that stated the token hash determines the output. Historical proposed-gift records in `records/proposed-gifts/6529NM-PG-2026-002/` are left untouched.
+
+## 2026-12-27: Mneme Foundation gift to LACMA
+
+Contributor maxand98 submits notes on the Mneme Foundation gift to LACMA announced on 30 November 2026 under `notes/wip/2026-12-27-mneme-lacma-gift-contribution/`. The announcement includes *Themes and Variations*, and the image caption on the Foundation's site names #443. It says Casey Reas is represented by works including works from his *CENTURY*, *Network* and *923 Empty Rooms* series, and names no edition numbers. The notes quote the current text of the *Themes and Variations* project page, the Vera Molnár and Martin Grasser artist studies, and the *CENTURY* and *923 EMPTY ROOMS* project essays, and suggest wording with sources. No Museum record is changed. Maintainers decide what, if anything, moves into the pages.
+
+## 2026-12-13 — Terraforms Binary and Meadow acquisition lot contribution
+
+Contributor SonOfLasG submits eight Terraforms parcels for consideration as one acquisition lot under program 6529NM-AP-03, with the essay, object schedule, sources and chronology, and rights note under `notes/wip/terraforms-binary-meadow-staging/`. No accession identifier or completion gate is invented. Maintainers confirm accession placement and promote through the Museum publication pipeline; the substitution of #4287 for #2740, the second Antenna-on purchase and the upgradeable renderer are flagged for the Museum to determine, and the evidence capture is available on request.
+
 ## 2026-09-27 — MAX PAIN publication contribution
 
 Contributor reports Shelby's editorial approval and authorizes opening a PR. The approved scribe-pass essay and revised blurb/credits are submitted unchanged under `notes/wip/max-pain-4188-staging/`, with a source chronology and review handoff. No accession identifier or completion gate is invented. Maintainers must confirm accession placement and promote through the Museum publication pipeline; exact media and institutional review remain pending.
@@ -5084,3 +5104,11 @@ a candidate. Retain its four document corrections and essay update. Add the toke
 The index includes cited source files at their historical commits and the rules for verifying the records.
 Check the files against their hashes and the media copies against the public URLs. Review the new package
 independently and rehearse it before the publisher signs. Publication remains open.
+
+## 29 December 2026 • Archive recovery and record verification
+
+Added maxand98’s AB5D example with david-6529’s retrieval evidence from #119. The reader’s operation and the recovery of individual artworks remain untested. Documented the unsigned envelope convention and the publication check for #163. The changes leave registry permissions and record schemas intact.
+
+## 29 December 2026 • Community research
+
+The Museum checked the script for *Themes and Variations* against the archived segments and added a dated count of addresses holding Squiggles. The working notes retain contributions from SonOfLasG and maxand98 on Terraforms, Chromie Squiggle, Summer Wagner and the Mneme gift. The Terraforms acquisition still needs reconciliation. The [standalone artwork motion](../../notes/wip/2026-12-29-standalone-artwork-motion.md) awaits a vote. Existing gift rules remain in force.
