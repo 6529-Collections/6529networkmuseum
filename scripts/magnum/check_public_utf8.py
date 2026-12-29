@@ -8,32 +8,37 @@ import sys
 
 REPOSITORY = Path(__file__).resolve().parents[2]
 ROOT = REPOSITORY / "records" / "proposed-gifts" / "6529NM-PG-2026-001" / "public" / "scholarship"
-# These are the UTF-8 byte prefixes produced when classic Windows-1252
-# mojibake markers (Â, Ã, â, ð) have themselves been saved as UTF-8. A marker
-# is reported only when a complete cp1252 -> UTF-8 repair round-trip succeeds
-# and removes at least one marker; valid Unicode such as ©, ×, —, or Å is not
-# rejected by a decoded-text character class.
-CLASSIC_MARKER_BYTES = (b"\xc3\x82", b"\xc3\x83", b"\xc3\xa2", b"\xc3\xb0")
-CLASSIC_MARKERS = "ÂÃâð"
+# Each marker represents a UTF-8 leading byte read as Windows-1252.
+# Its byte sequence covers exactly one original character.
+MARKER_WIDTHS = {"Â": 2, "Ã": 2, "â": 3, "ð": 4}
+CLASSIC_MARKER_BYTES = tuple(marker.encode("utf-8") for marker in MARKER_WIDTHS)
 REPLACEMENT = "\ufffd"
 
 
 def classic_mojibake_repair(text: str, raw: bytes) -> str | None:
-    """Return a repaired candidate only for a conservative classic signature."""
+    """Return a candidate only where strict decoding removes a classic marker."""
 
     if not any(signature in raw for signature in CLASSIC_MARKER_BYTES):
         return None
-    before = sum(text.count(marker) for marker in CLASSIC_MARKERS)
-    if before == 0:
+    parts: list[str] = []
+    start = 0
+    for index, char in enumerate(text):
+        width = MARKER_WIDTHS.get(char)
+        if width is None:
+            continue
+        # Valid Unicode elsewhere in the manuscript can prevent a whole-file repair.
+        try:
+            repaired = text[index : index + width].encode("cp1252").decode("utf-8")
+        except UnicodeError:
+            continue
+        if repaired in MARKER_WIDTHS or repaired == REPLACEMENT:
+            continue
+        parts.extend((text[start:index], repaired))
+        start = index + width
+    if not parts:
         return None
-    try:
-        repaired = text.encode("cp1252").decode("utf-8")
-    except (UnicodeEncodeError, UnicodeDecodeError):
-        return None
-    after = sum(repaired.count(marker) for marker in CLASSIC_MARKERS)
-    if repaired == text or after >= before or REPLACEMENT in repaired:
-        return None
-    return repaired
+    parts.append(text[start:])
+    return "".join(parts)
 
 
 def main() -> int:

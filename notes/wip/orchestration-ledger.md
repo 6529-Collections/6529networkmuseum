@@ -5120,3 +5120,11 @@ The Museum checked the script for *Themes and Variations* against the archived s
 ## 29 December 2026 • Token ranks in *923 Empty Rooms*
 
 The [trait analysis](../../docs/generative-trait-analysis.md#how-token-scores-tie) documents the rounding effect reported in #178. Both statistical fields reproduce the published scores and ranks for all 924 tokens under the pinned method. The descriptor remains unchanged.
+
+## 29 December 2026 • HEAD response lengths
+
+The [HTTPS fetcher](../../scripts/safe_fetch.py) accepts an empty HEAD response when Content-Length gives the size of the corresponding GET, as [RFC 9110 section 8.6](https://www.rfc-editor.org/rfc/rfc9110.html#section-8.6) specifies. The fetcher caps both declared and received sizes. The [tests](../../tests/test_control_plane.py) cover issue #179.
+
+## 29 December 2026 • Manuscript checks and context links
+
+The [Magnum text check](../../scripts/magnum/check_public_utf8.py) detects a damaged character even when the surrounding text contains valid accents or punctuation (#180). The [link check](../../scripts/check_public_links.py) now preserves the spaces around punctuation when constructing GitHub heading links. Eight links across six *Keys and Gates* texts now point to the intended [context register](../../records/programs/6529NM-AP-01/public/contexts/index.md) sections (#181).

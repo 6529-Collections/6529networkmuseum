@@ -560,6 +560,32 @@ class ControlPlaneTests(unittest.TestCase):
         with self.assertRaises(FetchPolicyError):
             fetcher.fetch("https://good.example.test/data")
 
+    def test_head_records_get_length_and_zero_received_bytes(self) -> None:
+        for size in (None, "0", "5", str(SAFE_FETCH_POLICY["max_response_bytes"])):
+            with self.subTest(size=size):
+                headers = {} if size is None else {"Content-Length": size}
+                fetcher, _ = self.make_mock_fetcher(
+                    {"good.example.test": ["93.184.216.34"]},
+                    {"good.example.test": (200, headers, b"", None)},
+                )
+                result = fetcher.fetch("https://good.example.test/data", method="HEAD")
+                self.assertEqual(b"", result.body)
+                self.assertEqual(0, result.observation.byte_length)
+                self.assertEqual(0, result.observation.hops[0].byte_length)
+                self.assertEqual(hashlib.sha256(b"").hexdigest(), result.observation.byte_sha256)
+                self.assertEqual(size, dict(result.observation.response_headers).get("content-length"))
+
+    def test_head_requires_empty_body_and_valid_bounded_length(self) -> None:
+        limit = int(SAFE_FETCH_POLICY["max_response_bytes"])
+        for size, body in (("1", b"x"), ("05", b""), (str(limit + 1), b"")):
+            with self.subTest(size=size):
+                fetcher, _ = self.make_mock_fetcher(
+                    {"good.example.test": ["93.184.216.34"]},
+                    {"good.example.test": (200, {"Content-Length": size}, body, None)},
+                )
+                with self.assertRaises(FetchPolicyError):
+                    fetcher.fetch("https://good.example.test/data", method="HEAD")
+
     def test_safe_fetch_rejects_ambiguous_response_framing_and_headers(self) -> None:
         bad_response_headers = (
             [("Content-Length", "2"), ("Content-Length", "2")],

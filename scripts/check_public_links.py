@@ -22,7 +22,8 @@ def github_slug(heading: str) -> str:
     heading = re.sub(r"[*_~]", "", heading)
     heading = unicodedata.normalize("NFC", heading).lower()
     heading = re.sub(r"[^\w\s-]", "", heading, flags=re.UNICODE)
-    return re.sub(r"\s+", "-", heading).strip("-")
+    # GitHub keeps one hyphen per space after removing punctuation.
+    return re.sub(r"\s", "-", heading).strip("-")
 
 
 def anchors_for(path: Path) -> set[str]:
