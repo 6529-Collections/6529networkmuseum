@@ -53,9 +53,9 @@ Across the group, light breaks into bands; traffic and herds set competing tempo
 ## Notes and source record
 
 [^1]: Fort Frederick: Grenada Tourism Authority, [Fort Frederick](https://www.puregrenada.com/fort-frederick/); UNESCO, [World Heritage tentative list](https://whc.unesco.org/en/tentativelists/1926/). The family account and the consent statement are the artist’s.
-[^2]: Parks Canada, [Visiting Lake Louise and Moraine Lake](https://parks.canada.ca/pn-np/ab/banff/visit/parkbus/louise), accessed 8 August 2026; the [Moraine Lake context entry](contexts/index.md#moraine-lake-access-out-007) keeps the official access policy separate from the artist’s 2024 capture conditions.
-[^3]: The [Berlin Wall context entry](contexts/index.md#berlin-wall-residual-barrier-out-005) and [source register](sources-and-bibliography.md) identify the public historical sources and preserve the unresolved exact location.
-[^4]: The [San Roque context entry](contexts/index.md#san-roque-dam-claim-out-014) cites the Instituto Nacional del Agua publication for the narrow 1944 dam-phase claim. The artist’s component and operating-description remain source-attributed.
+[^2]: Parks Canada, [Visiting Lake Louise and Moraine Lake](https://parks.canada.ca/pn-np/ab/banff/visit/parkbus/louise), accessed 8 August 2026; the [Moraine Lake context entry](contexts/index.md#moraine-lake-access--out-007) keeps the official access policy separate from the artist’s 2024 capture conditions.
+[^3]: The [Berlin Wall context entry](contexts/index.md#berlin-wall--residual-barrier--out-005) and [source register](sources-and-bibliography.md) identify the public historical sources and preserve the unresolved exact location.
+[^4]: The [San Roque context entry](contexts/index.md#san-roque-dam-claim--out-014) cites the Instituto Nacional del Agua publication for the narrow 1944 dam-phase claim. The artist’s component and operating-description remain source-attributed.
 
 ## Revision history
 

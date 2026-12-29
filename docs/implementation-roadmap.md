@@ -1104,3 +1104,15 @@ The adjacent practice study now covers recovery of the AB5D reader and index. Th
 ## 29 December 2026 • Community research
 
 The Museum checked the script for *Themes and Variations* against the archived segments and added a dated count of addresses holding Squiggles. The working notes retain contributions from SonOfLasG and maxand98 on Terraforms, Chromie Squiggle, Summer Wagner and the Mneme gift. The Terraforms acquisition still needs reconciliation. The [standalone artwork motion](../notes/wip/2026-12-29-standalone-artwork-motion.md) offers an alternative to [proposal #1782477](https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=e611f2fd-ebf0-4d68-bd7e-63695d362c3c). Existing gift rules remain in force.
+
+## 29 December 2026 • Token ranks in *923 Empty Rooms*
+
+The [trait analysis](generative-trait-analysis.md#how-token-scores-tie) documents the rounding effect reported in #178. Both statistical fields reproduce the published scores and ranks for all 924 tokens under the pinned method. The descriptor remains unchanged.
+
+## 29 December 2026 • HEAD response lengths
+
+The [HTTPS fetcher](../scripts/safe_fetch.py) accepts an empty HEAD response when Content-Length gives the size of the corresponding GET, as [RFC 9110 section 8.6](https://www.rfc-editor.org/rfc/rfc9110.html#section-8.6) specifies. The fetcher caps both declared and received sizes. The [tests](../tests/test_control_plane.py) cover issue #179.
+
+## 29 December 2026 • Manuscript checks and context links
+
+The [Magnum text check](../scripts/magnum/check_public_utf8.py) detects a damaged character even when the surrounding text contains valid accents or punctuation (#180). The [link check](../scripts/check_public_links.py) now preserves the spaces around punctuation when constructing GitHub heading links. Eight links across six *Keys and Gates* texts now point to the intended [context register](../records/programs/6529NM-AP-01/public/contexts/index.md) sections (#181).

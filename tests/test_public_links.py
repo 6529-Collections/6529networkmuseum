@@ -9,6 +9,34 @@ class PublicLinksTest(unittest.TestCase):
     def test_public_links_and_anchors_resolve(self) -> None:
         self.assertEqual(check_links(), [])
 
+    def test_github_preserves_spaces_around_removed_punctuation(self) -> None:
+        with tempfile.TemporaryDirectory(dir=Path(__file__).resolve().parent) as folder:
+            root = Path(folder)
+            page = root / "contexts.md"
+            page.write_text(
+                "## Fort Frederick, Grenada \u2014 OUT-004\n"
+                "## Berlin Wall / *Residual Barrier* \u2014 OUT-005\n"
+                "## Berlin Wall / *Residual Barrier* \u2014 OUT-005\n",
+                encoding="utf-8",
+            )
+            self.assertEqual(
+                anchors_for(page),
+                {
+                    "fort-frederick-grenada--out-004",
+                    "berlin-wall--residual-barrier--out-005",
+                    "berlin-wall--residual-barrier--out-005-1",
+                },
+            )
+            (root / "essay.md").write_text(
+                "[Fort](contexts.md#fort-frederick-grenada--out-004)\n"
+                "[Berlin](contexts.md#berlin-wall--residual-barrier--out-005)\n"
+                "[Broken](contexts.md#fort-frederick-grenada-out-004)\n",
+                encoding="utf-8",
+            )
+            errors = check_links(root)
+            self.assertEqual(len(errors), 1)
+            self.assertIn("missing anchor: contexts.md#fort-frederick-grenada-out-004", errors[0])
+
     def test_duplicate_headings_get_unique_generated_anchors(self) -> None:
         with tempfile.TemporaryDirectory(
             dir=Path(__file__).resolve().parents[1] / "tests"

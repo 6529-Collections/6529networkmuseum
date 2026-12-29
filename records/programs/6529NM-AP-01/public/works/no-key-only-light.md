@@ -19,4 +19,4 @@ Two figures, seen from behind as silhouettes, face a doorway at the end of a rou
 - **As submitted:** Fort Frederick, Grenada; the submission gives 2020, and the artist’s account opens in 2021; Canon 6D Mark II at 33 mm; light adjustments in Lightroom.
 - **Selection:** place 4 of 16; voting in the Keys and Gates Wave closed on 9 July 2026, 12:00 UTC · [Wave submission](https://6529.io/waves/4ff022b3-aa17-4a0a-ba78-58f64ff1d427?drop=57c49f95-7854-4a2a-ba2c-d448bc7827fc), serial 1152154
 - **Media:** [Media and source record](../media-joins.md#out-004)
-- **Registers:** [Fort Frederick](../contexts/index.md#fort-frederick-grenada-out-004) · [Rights and consent](../rights-and-consent.md#work-by-work-matrix) · [Sources](../sources-and-bibliography.md) · [Research and record](../institutional-record.md)
+- **Registers:** [Fort Frederick](../contexts/index.md#fort-frederick-grenada--out-004) · [Rights and consent](../rights-and-consent.md#work-by-work-matrix) · [Sources](../sources-and-bibliography.md) · [Research and record](../institutional-record.md)

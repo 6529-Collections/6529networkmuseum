@@ -559,16 +559,20 @@ class SafeHTTPSFetcher:
                 status = int(response.status)
                 response_pairs = _response_header_pairs(response)
                 declared_size = _validate_response_headers(response_pairs)
+                limit = int(self.policy["max_response_bytes"])
+                if declared_size is not None and declared_size > limit:
+                    raise FetchPolicyError("response Content-Length exceeds policy")
                 media_type = _media_type(response_pairs)
                 observed_at = _now(self.clock).isoformat(timespec="milliseconds").replace("+00:00", "Z")
                 body = self._read_limited(
                     response,
-                    int(self.policy["max_response_bytes"]),
+                    limit,
                     time.monotonic() + float(self.policy["read_timeout_seconds"]),
                 )
                 if method == "HEAD" and body:
                     raise FetchPolicyError("HEAD response unexpectedly contained a body")
-                if declared_size is not None and declared_size != len(body):
+                # RFC 9110 section 8.6 gives HEAD the length of the corresponding GET.
+                if method != "HEAD" and declared_size is not None and declared_size != len(body):
                     raise FetchPolicyError("response Content-Length does not match actual bytes")
                 bound_headers = _bound_response_headers(response_pairs)
                 hops.append(

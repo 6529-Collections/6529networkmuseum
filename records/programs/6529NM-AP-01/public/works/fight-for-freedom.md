@@ -17,4 +17,4 @@ Two women lean from separate windows in the side of a weathered teal train cross
 - **As submitted:** Dhaka, Bangladesh, 2020; Nikon D7200 with a 50 mm lens; collage made in Photoshop.
 - **Selection:** place 15 of 16; voting in the Keys and Gates Wave closed on 9 July 2026, 12:00 UTC · [Wave submission](https://6529.io/waves/4ff022b3-aa17-4a0a-ba78-58f64ff1d427?drop=8ac2b1b8-64f9-48ef-b41b-04ee3a9ba3ab), serial 993675
 - **Media:** [Media and source record](../media-joins.md#out-015)
-- **Registers:** [Liberation War](../contexts/index.md#bangladesh-liberation-war-out-015) · [Rights and consent](../rights-and-consent.md#work-by-work-matrix) · [Sources](../sources-and-bibliography.md) · [Research and record](../institutional-record.md)
+- **Registers:** [Liberation War](../contexts/index.md#bangladesh-liberation-war--out-015) · [Rights and consent](../rights-and-consent.md#work-by-work-matrix) · [Sources](../sources-and-bibliography.md) · [Research and record](../institutional-record.md)
