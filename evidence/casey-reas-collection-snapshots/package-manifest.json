@@ -35,7 +35,7 @@
     "network_fetch_migration_required": false,
     "no_pr7_migration_claim": false,
     "approved_fetch_module": "scripts/safe_fetch.py",
-    "approved_fetch_module_sha256": "sha256:d5ad884e4bceafe26c85bedc3139c6dc18c92b6d7ffde1d11d30030b01193315",
+    "approved_fetch_module_sha256": "sha256:9fcf04a850a913641b8c81cf893e52a82ec82554ad763a13ed99fde1aa46b159",
     "approved_fetch_module_pr7_blob_oid": "4b42a53b0e9d7a9bd409ae4c1ccbc8bf5a9462bc",
     "fetch_guard_module": "scripts/check_fetch_guard.py",
     "fetch_guard_module_sha256": "sha256:3406b88fa6e0a7e3faf8726d05b1aeceee500fa33c8f94bba25b18bf3ae1b4d8",
@@ -1090,8 +1090,8 @@
       {
         "path": "scripts/safe_fetch.py",
         "role": "executable-or-test-source",
-        "sha256": "sha256:d5ad884e4bceafe26c85bedc3139c6dc18c92b6d7ffde1d11d30030b01193315",
-        "size": 26871
+        "sha256": "sha256:9fcf04a850a913641b8c81cf893e52a82ec82554ad763a13ed99fde1aa46b159",
+        "size": 27166
       },
       {
         "path": "scripts/verify_casey_snapshot_package.py",
@@ -1126,8 +1126,8 @@
       {
         "path": "tests/test_control_plane.py",
         "role": "executable-or-test-source",
-        "sha256": "sha256:55c140c6ad4c5c54881f932dc9f79e84af06e8871d454fef443933d8a8269380",
-        "size": 80459
+        "sha256": "sha256:4ed10de2dce4e7ae67f1a2477740352bdac6d952113787da5668745eed354124",
+        "size": 82046
       }
     ]
   },
