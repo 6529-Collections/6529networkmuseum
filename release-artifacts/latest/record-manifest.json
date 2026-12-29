@@ -68,8 +68,8 @@
     {
       "byte_mode": "lf-normalized",
       "path": ".github/workflows/museum-validation.yml",
-      "sha256": "sha256:9fef2f34788e9881bd93acd48fd8129c8051f6883c56645158279234a99a7dfe",
-      "size": 18336
+      "sha256": "sha256:c4d7efc8ff4e6443f9db6c23ad7ad0a40bd79173ca774a605a552c2544837c32",
+      "size": 18380
     },
     {
       "byte_mode": "lf-normalized",
@@ -92,14 +92,14 @@
     {
       "byte_mode": "lf-normalized",
       "path": "CONTRIBUTING.md",
-      "sha256": "sha256:71bb5a5a5c1f7eb4d15d3c691b4bcbde1dce6f00d917585944569f04643803c8",
-      "size": 9665
+      "sha256": "sha256:a6f2cc94ffd4d5dde05a92cc424fbbbe1463e6a94ba6cc0ab90d2828aa4b4b76",
+      "size": 9820
     },
     {
       "byte_mode": "lf-normalized",
       "path": "INDEX.md",
-      "sha256": "sha256:ecb4d361292e89202c60166dd60a5bdb79eb7c670de94288d3a5fc2fc08b2a86",
-      "size": 124554
+      "sha256": "sha256:5142d47e268c4b8828ca9048988bd53285de9a3a6a6c66c972b071c904ce4da8",
+      "size": 126115
     },
     {
       "byte_mode": "lf-normalized",
@@ -276,8 +276,8 @@
     {
       "byte_mode": "lf-normalized",
       "path": "docs/implementation-roadmap.md",
-      "sha256": "sha256:f633bc798bda47c5b7b3f2f2f0d2a6ab75ad20565450e6e63bfdf279c075769f",
-      "size": 71127
+      "sha256": "sha256:f374395d4dd8c92ec7bad008a871bf220bce3e9f965fded0ab2add5798fa3616",
+      "size": 71415
     },
     {
       "byte_mode": "lf-normalized",
@@ -38807,6 +38807,12 @@
     },
     {
       "byte_mode": "lf-normalized",
+      "path": "scripts/refresh_merge_manifest.py",
+      "sha256": "sha256:d4cbc13c2cf010b0388ec6e1a45fddd3022ac3c7bfe7fc1e67381015cefe7681",
+      "size": 2729
+    },
+    {
+      "byte_mode": "lf-normalized",
       "path": "scripts/safe_fetch.py",
       "sha256": "sha256:d5ad884e4bceafe26c85bedc3139c6dc18c92b6d7ffde1d11d30030b01193315",
       "size": 26871
@@ -39641,6 +39647,12 @@
     },
     {
       "byte_mode": "lf-normalized",
+      "path": "tests/test_refresh_merge_manifest.py",
+      "sha256": "sha256:118ee7767708f5bcb63d52d7daf1f920bc2a4dcdbaf163b0003b1a6e57bea71d",
+      "size": 3544
+    },
+    {
+      "byte_mode": "lf-normalized",
       "path": "tests/test_rights_handbook.py",
       "sha256": "sha256:dc282991f1d9ea7d3ea0b1a4c0dda15252c9af21c18cc5b178f2cbca0f085e6e",
       "size": 12747
@@ -39726,9 +39738,9 @@
   "manifest_commitment": {
     "algorithm": 1,
     "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-    "digest": "0xa8bfa500af4bd124349f527f700868c631e9478271d67f8b8d79461845a021f2"
+    "digest": "0x6170131dbb0fa9198bb0492d700f0188cce717e1efb191c7e31fbc35e0e98174"
   },
-  "manifest_sha256": "sha256:ed845e5b391a630026dd35c88f19b344c06cef055a7d3ac25999977c6e41a4ff",
+  "manifest_sha256": "sha256:1703420e00ca12079e8d1417e8a70e72d81d582a5e4ad548721eebfabf18e3ec",
   "manifest_type": "6529NM_RECORD_MANIFEST",
   "manifest_version": "1.1.0"
 }

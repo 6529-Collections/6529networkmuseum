@@ -1092,3 +1092,7 @@ change: the register is the same at both commits.
 ## 16 December 2026 • Registry publication
 
 Prepare a single second release against the first sealed catalogue. See the [publication ledger](../notes/wip/orchestration-ledger.md#16-december-2026--combined-second-release) for its scope and remaining checks.
+
+## 29 December 2026. Release manifest conflicts
+
+The [merge procedure](../INDEX.md#refresh-a-conflicted-release-manifest) uses the trusted main generator when the manifest is the sole conflict. CI checks the digest before it validates records. Each new head still needs full validation.
