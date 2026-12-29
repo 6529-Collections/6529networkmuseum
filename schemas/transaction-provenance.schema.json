@@ -75,6 +75,12 @@
       "properties": {
         "$schema": {"type": "string", "minLength": 1},
         "accession_lot_id": {"type": "string", "pattern": "^6529NM\\.\\d{4}\\.\\d{3}$"},
+        "delivery_receipts": {
+          "type": "array",
+          "minItems": 2,
+          "uniqueItems": true,
+          "items": {"$ref": "#/$defs/provenanceSchedule/properties/common_receipt"}
+        },
         "common_receipt": {
           "type": "object",
           "additionalProperties": false,
@@ -141,14 +147,15 @@
           "required": ["chain", "chain_id", "historical_method", "primary_evidence", "title_boundary"]
         }
       },
-      "required": ["accession_lot_id", "common_receipt", "evidence_refs", "historical_event_boundary", "objects", "provenance_limits", "record_control", "record_id", "record_type", "verification_method"]
+      "oneOf": [{"required": ["common_receipt"]}, {"required": ["delivery_receipts"]}],
+      "required": ["accession_lot_id", "evidence_refs", "historical_event_boundary", "objects", "provenance_limits", "record_control", "record_id", "record_type", "verification_method"]
     }
   },
   "allOf": [
     {"$ref": "#/$defs/provenanceSchedule"},
     {
       "type": "object",
-      "required": ["$schema"],
+      "required": ["$schema", "common_receipt"],
       "properties": {"$schema": {"type": "string", "minLength": 1}}
     }
   ]

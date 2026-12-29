@@ -5128,3 +5128,7 @@ The [HTTPS fetcher](../../scripts/safe_fetch.py) accepts an empty HEAD response 
 ## 29 December 2026 • Manuscript checks and context links
 
 The [Magnum text check](../../scripts/magnum/check_public_utf8.py) detects a damaged character even when the surrounding text contains valid accents or punctuation (#180). The [link check](../../scripts/check_public_links.py) now preserves the spaces around punctuation when constructing GitHub heading links. Eight links across six *Keys and Gates* texts now point to the intended [context register](../../records/programs/6529NM-AP-01/public/contexts/index.md) sections (#181).
+
+## 29 December 2026 • Purchases delivered in several transactions
+
+The [purchase guide](../../docs/purchase-deliveries.md) explains how to record several deliveries against one payment (#182). Each token has its own transfer evidence. A log index can recur in a later block. The register, title bindings and provenance schedule must identify the same delivery for each object. Existing purchases retain their single receipt.

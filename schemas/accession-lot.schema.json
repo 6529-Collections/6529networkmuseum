@@ -369,6 +369,12 @@
         "source_manifest": {"$ref": "#/$defs/sourceManifest"},
         "evidence_grade": {"type": "string", "minLength": 1}
       },
+      "if": {"properties": {"provenance_schedule": {"required": ["delivery_receipts"]}}, "required": ["provenance_schedule"]},
+      "then": {
+        "properties": {"acquisition_method": {"const": "purchase"}},
+        "required": ["acquisition_authorization_record"],
+        "not": {"required": ["receipt_summary"]}
+      },
       "required": ["accession_number", "acquisition_method", "acceptance_date", "object_ids", "governing_references"]
     }
   ],
