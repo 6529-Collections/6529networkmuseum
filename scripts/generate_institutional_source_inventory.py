@@ -12,7 +12,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 PACKAGE = ROOT / "records" / "institutional-practice"
 OUTPUT = ROOT / "docs" / "institutional-source-inventory.json"
-RESEARCH_CUTOFF = "2026-08-04"
+RESEARCH_CUTOFF = "2026-12-29"
 MARKDOWN_LINK = re.compile(r"\[([^\]]+)\]\((https://[^)]+)\)")
 WHITESPACE = re.compile(r"\s+")
 

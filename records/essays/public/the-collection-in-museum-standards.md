@@ -81,11 +81,11 @@ him as an American one.[^seymour] A record that carries both numbers sends its
 reader to both descriptions.
 
 Wikidata is a multilingual knowledge base. Volunteers and automated programs
-write it, and it is published under the Creative Commons public-domain
-dedication, with no rights reserved. It supplies structured data to Wikipedia,
-the other Wikimedia projects and anyone else who wants it.[^wikidata] Each entry
-is numbered with a Q, and one of its properties, P245, holds an entry's ULAN
-number.[^p245]
+write its structured data, which Wikidata releases under Creative Commons CC0.
+Text in its other namespaces uses CC BY-SA 4.0.[^wikidata-licensing] The data
+is available to Wikipedia, the other Wikimedia projects and anyone else who
+wants it.[^wikidata] Items have Q identifiers and properties have P identifiers.[^wikidata-identifiers]
+P245 holds an item's ULAN number.[^p245]
 
 The release of 29 November 2026 gives Wikidata numbers for twelve artists and
 organizations, six of them with ULAN numbers as well. For Casey Reas, Q5006090,
@@ -251,6 +251,8 @@ description or a still.
 [^release-2]: The manifest of the release of 29 November 2026, [bafkreigf6ylp2egyomdgi5eaxbpj2mibo2s4u4zdhmu7fmnszgvyi2c3i4](https://media.6529.io/ipfs/bafkreigf6ylp2egyomdgi5eaxbpj2mibo2s4u4zdhmu7fmnszgvyi2c3i4), on IPFS. The terms were read on the Getty's pages for [300046300](https://vocab.getty.edu/page/aat/300046300), [300025103](https://vocab.getty.edu/page/aat/300025103), [300025687](https://vocab.getty.edu/page/aat/300025687), [300266042](https://vocab.getty.edu/page/aat/300266042), [300386810](https://vocab.getty.edu/page/aat/300386810) and [300444149](https://vocab.getty.edu/page/aat/300444149) on 29 November 2026.
 [^seymour]: Wikidata, [Q375282](https://www.wikidata.org/wiki/Q375282); Getty, [ULAN 500069009](https://vocab.getty.edu/page/ulan/500069009); both read 29 November 2026.
 [^wikidata]: Wikidata, [Introduction](https://www.wikidata.org/wiki/Wikidata:Introduction), read 29 November 2026.
+[^wikidata-licensing]: Wikidata, [Licensing](https://www.wikidata.org/wiki/Wikidata:Licensing), read 26 December 2026.
+[^wikidata-identifiers]: Wikidata, [Help:Items](https://www.wikidata.org/wiki/Help:Items/en) and [Help:Properties](https://www.wikidata.org/wiki/Help:Properties), read 26 December 2026.
 [^p245]: Wikidata, [Property P245, Union List of Artist Names ID](https://www.wikidata.org/wiki/Property:P245).
 [^magnum]: Wikidata, [Q372899](https://www.wikidata.org/wiki/Q372899), and Getty, [ULAN 500372881](https://vocab.getty.edu/page/ulan/500372881), both read 29 November 2026; Wikidata, [Q5006090](https://www.wikidata.org/wiki/Q5006090).
 [^lido]: ICOM International Committee for Documentation, [What is LIDO](https://icom-documentation.mini.icom.museum/working-groups/lido/lido-overview/about-lido/what-is-lido/), read 29 November 2026.
@@ -275,7 +277,7 @@ description or a still.
 ## Revision note
 
 - **1.0.0, 29 November 2026:** First published. On 6 December 2026 the description of the Museum's site was brought up to date and a count of the registry's records was removed.
-- **1.1.0, 12 December 2026:** The registry section names the registry on Ethereum mainnet. The counts are dated by the release of 29 November 2026 they come from, and the notes cite the records of release 1 on Ethereum mainnet and their files on IPFS. On 14 December 2026 the opening was corrected to say what other systems number, the description of Wikidata was shortened, and a long sentence about the photograph's first records was split in two.
+- **1.1.0, 12 December 2026:** The registry section names the registry on Ethereum mainnet. The counts are dated by the release of 29 November 2026 they come from, and the notes cite the records of release 1 on Ethereum mainnet and their files on IPFS. On 14 December 2026 the opening was corrected to say what other systems number, the description of Wikidata was shortened, and a long sentence about the photograph's first records was split in two. On 26 December 2026 the Wikidata description was corrected to distinguish the licence for structured data from the licence for text in other namespaces, and Q identifiers for items from P identifiers for properties.
 
 ---
 

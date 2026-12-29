@@ -1096,3 +1096,11 @@ Prepare a single second release against the first sealed catalogue. See the [pub
 ## 29 December 2026. Release manifest conflicts
 
 The [merge procedure](../INDEX.md#refresh-a-conflicted-release-manifest) uses the trusted main generator when the manifest is the sole conflict. CI checks the digest before it validates records. Each new head still needs full validation.
+
+## 29 December 2026 • Archive recovery and record verification
+
+The adjacent practice study now covers recovery of the AB5D reader and index. The record model distinguishes review on GitHub from publication through 6529 Provenance. Check the revised essay in the next publication review.
+
+## 29 December 2026 • Community research
+
+The Museum checked the script for *Themes and Variations* against the archived segments and added a dated count of addresses holding Squiggles. The working notes retain contributions from SonOfLasG and maxand98 on Terraforms, Chromie Squiggle, Summer Wagner and the Mneme gift. The Terraforms acquisition still needs reconciliation. The [standalone artwork motion](../notes/wip/2026-12-29-standalone-artwork-motion.md) offers an alternative to [proposal #1782477](https://6529.io/waves/5f207393-5418-4a75-8738-e40edb44a94d?drop=e611f2fd-ebf0-4d68-bd7e-63695d362c3c). Existing gift rules remain in force.

@@ -1,13 +1,40 @@
 {
   "schema": "museum:institutional-source-inventory:v1",
-  "research_cutoff": "2026-08-04",
-  "source_count": 255,
+  "research_cutoff": "2026-12-29",
+  "source_count": 260,
   "sources": [
     {
       "url": "https://0xcollection.org/",
       "labels": [
         "0xCollection",
         "0xCollection site"
+      ],
+      "cited_by": [
+        "records/institutional-practice/adjacent-chain-native-practice.md"
+      ]
+    },
+    {
+      "url": "https://ab5d.xyz/about/who/",
+      "labels": [
+        "AB5D’s account of its governance"
+      ],
+      "cited_by": [
+        "records/institutional-practice/adjacent-chain-native-practice.md"
+      ]
+    },
+    {
+      "url": "https://ab5d.xyz/api/onchain/deployment",
+      "labels": [
+        "Ethereum publication"
+      ],
+      "cited_by": [
+        "records/institutional-practice/adjacent-chain-native-practice.md"
+      ]
+    },
+    {
+      "url": "https://ab5d.xyz/api/onchain/manifest",
+      "labels": [
+        "manifest"
       ],
       "cited_by": [
         "records/institutional-practice/adjacent-chain-native-practice.md"
@@ -613,6 +640,24 @@
       ],
       "cited_by": [
         "records/institutional-practice/profiles/serpentine-arts-technologies.md"
+      ]
+    },
+    {
+      "url": "https://github.com/6529-Collections/6529networkmuseum/issues/119",
+      "labels": [
+        "proposed this example"
+      ],
+      "cited_by": [
+        "records/institutional-practice/adjacent-chain-native-practice.md"
+      ]
+    },
+    {
+      "url": "https://github.com/6529-Collections/6529networkmuseum/issues/119#issuecomment-8078720918",
+      "labels": [
+        "retrieved all three files"
+      ],
+      "cited_by": [
+        "records/institutional-practice/adjacent-chain-native-practice.md"
       ]
     },
     {

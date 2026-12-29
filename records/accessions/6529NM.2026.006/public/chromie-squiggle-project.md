@@ -16,6 +16,8 @@ Calderon has said that he wrote the Squiggle as a proof of concept, a way to sho
 
 LACMA holds *Chromie Squiggle 9,999*, a gift of the artist, minted for the museum on 21 August 2024.[^2] SquiggleDAO, a collector group devoted to the project, counts the 6529 Network Museum as the thirteenth institution to hold a Squiggle; the count is unverified.[^5]
 
+On 29 December 2026, the Art Blocks contract recorded 2,961 distinct Ethereum addresses holding the 10,000 Squiggles.[^6] One collector can use several addresses, and one address can hold works for several collectors.
+
 ## The Museum's token
 
 The Museum holds [#6529](6529NM.2026.006.01.md), a Ribbed Squiggle whose grey arcs carry the colour from green to violet, minted on 15 January 2021 and held by its minter until it came to the Museum on 19 October 2026.
@@ -27,7 +29,10 @@ The Museum holds [#6529](6529NM.2026.006.01.md), a Ribbed Squiggle whose grey ar
 [^3]: The *Chromie Squiggle* project script as stored on the Art Blocks contract. Slinky: byte 31 below 35; Pipe: a Slinky with byte 22 below 32. Fuzzy: byte 22 below 32 on a line that is not Slinky. Bold: byte 23 below 15 on a line that is neither Slinky nor Fuzzy. Ribbed: byte 24 below 30 on a line that is not Slinky, Fuzzy or Bold. Starting hue: byte 29; direction: byte 30; spread: byte 28.
 [^4]: Derek Edwards, ["On Chromie Squiggle"](https://www.artblocks.io/articles/on-chromie-squiggle), Art Blocks, 8 August 2025, published under the byline Derek Edws; Art Blocks, ["NFT Metadata Storage at Art Blocks"](https://docs.artblocks.io/protocol/on-chain-storage/).
 [^5]: SquiggleDAO, messages in the purchase discussion on 6529.io, 19 and 21 October 2026.
+[^6]: At [Ethereum block 26,735,134](https://etherscan.io/block/26735134) (09:39:35 UTC), the Museum read `ownerOf` for token IDs 0 through 9,999 on the [original Art Blocks contract](https://etherscan.io/address/0x059edd72cd353df5106d2b9cc5ab83a52287ac3a) and counted each address once. PublicNode and dRPC returned the same address for each token.
 
 ## Publication details
 
 Published by the 6529 Network Museum, version 1, 29 November 2026; version 2, 7 December 2026, separates the public mint from the artist's later mints, names the three launch projects, gives the official type name Pipe and corrects the number of background greys. Research to 7 December 2026.
+
+Version 3, 29 December 2026, adds the count of addresses holding Squiggles at the suggestion of [maxand98](https://github.com/6529-Collections/6529networkmuseum/issues/142).
