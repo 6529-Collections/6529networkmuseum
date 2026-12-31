@@ -37441,8 +37441,8 @@
     {
       "byte_mode": "lf-normalized",
       "path": "requirements-dev.txt",
-      "sha256": "sha256:a2a41bd54c0e7cc9bb2266dae1a416821899b034d378acae6c0070412c40dfa0",
-      "size": 23511
+      "sha256": "sha256:c74d9df392f16d0747f2001729ce881790037da442450be8233f8fdb5da81861",
+      "size": 24177
     },
     {
       "byte_mode": "lf-normalized",
@@ -39665,6 +39665,12 @@
     },
     {
       "byte_mode": "lf-normalized",
+      "path": "tests/test_record_formats.py",
+      "sha256": "sha256:dfd11a035af388edcff44a63556e9270249d2c8d56c1ab05d4bb71e971a1c331",
+      "size": 2728
+    },
+    {
+      "byte_mode": "lf-normalized",
       "path": "tests/test_record_references.py",
       "sha256": "sha256:d7ce569230dd8319b818174735a986bd18a604c61b06fc5c8c02174e9a68d68a",
       "size": 1588
@@ -39768,9 +39774,9 @@
   "manifest_commitment": {
     "algorithm": 1,
     "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-    "digest": "0xa6c7582de3409acfa8986fbc83845a5cf682d1bbc49bfe0734d6208615bead59"
+    "digest": "0xaf04974c6ec8dd63a5697b34df10631c1715b10ff8e422f89f52d3bd1d775a1b"
   },
-  "manifest_sha256": "sha256:a62c42340e52cd6de6e387943865b5238615c43c34f0a78c363f0d69a9102650",
+  "manifest_sha256": "sha256:363f707528c78fe4aae4cabb543a67d50c442e74170a1f1bf6f408cc98372cee",
   "manifest_type": "6529NM_RECORD_MANIFEST",
   "manifest_version": "1.1.0"
 }
