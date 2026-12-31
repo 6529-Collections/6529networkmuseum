@@ -42,25 +42,26 @@ The Museum currently presents its work through three layers.
 
 ### Published catalogue
 
-During this transition, the repository is the Museum's authoritative public
-catalogue. Readers can inspect its sources, follow its revisions, and propose
+The repository carries the Museum's public working catalogue and revision
+history. Readers can inspect its sources, follow its revisions, and propose
 amendments through reviewed pull requests. Cryptographic commitments fix each
 edition and bind it to the complete governed inventory from which it was
 published.
 
 ### Permanent record
 
-The stated Fall 2026 goal is for every admitted Museum record—from governance
-decisions and policies to accessions, provenance, rights, preservation events,
-and later corrections—to have an on-chain commitment and append-only lineage
-in a custom contract. Larger essays, images, software packages, and
-preservation files may remain on content-addressed storage while the contract
-records their identity, schema, hash, location, authority, effective time, and
-append-only history.
+The Museum publishes its record to
+[6529 Provenance](https://github.com/6529-Collections/6529-provenance), a
+`ProvenanceRegistry` contract on Ethereum mainnet, at
+[`0x03412407fB9B9c38fFBA1046712a6d8cd9D52707`](https://eth.blockscout.com/address/0x03412407fB9B9c38fFBA1046712a6d8cd9D52707).
+The published records and the files listed in the release index are stored on
+IPFS, and the registry holds each record's digest, schema, IPFS address,
+authority, effective time, and append-only lineage.
 
-Contract design is in progress; deployment and activation remain pending. The
-repository will continue to carry the published record until independent
-readback from the contract and its committed payloads has been verified.
+Release 1 was sealed on 11 December 2026 with 3,676 records and 6,805 indexed
+files. A record that changes is published as a new version of the same subject
+without erasing earlier versions. 6529 Provenance superseded the August 2026
+plan for a contract of the Museum's own.
 
 ### Public encounter
 
@@ -68,10 +69,9 @@ The website presents the art and its scholarship. It is designed for close
 looking, reading, accessibility, and discovery. The published catalogue
 supplies the authority behind each page.
 
-The current site draws on a fixed edition of the public repository. In time,
-the same records will be read from the contract and its content-addressed
-documents. Exhibitions and software may change; accession, provenance, and
-publication histories will remain continuous.
+The site draws its records from the registry and verifies each record against
+its hash before displaying it. Exhibitions and software may change; accession,
+provenance, and publication histories will remain continuous.
 
 ## Continuity
 
