@@ -246,6 +246,9 @@ class StreamAdapterTests(unittest.TestCase):
         subprocess.run(["git", "commit", "-qm", "manifest mutation"], cwd=root, check=True)
         return subprocess.check_output(["git", "rev-parse", "HEAD"], cwd=root, text=True).strip()
 
+    def _entry(self, manifest: dict, path: str) -> dict:
+        return next(entry for entry in manifest["entries"] if entry["path"] == path)
+
     def _recommit_manifest_body(self, manifest: dict) -> None:
         body = copy.deepcopy(manifest)
         body.pop("manifest_commitment", None)
@@ -311,10 +314,10 @@ class StreamAdapterTests(unittest.TestCase):
             manifest["canonicalization"]["future"] = True
 
         def mutate_entry_shape(manifest: dict) -> None:
-            manifest["entries"][0]["future"] = True
+            self._entry(manifest, "records/entities/E.json")["future"] = True
 
         def mutate_unlisted_entry(manifest: dict) -> None:
-            invented = copy.deepcopy(manifest["entries"][0])
+            invented = copy.deepcopy(self._entry(manifest, "records/entities/E.json"))
             invented["path"] = "unlisted/evil.json"
             manifest["entries"].append(invented)
             manifest["entries"].sort(key=lambda entry: entry["path"])
@@ -332,16 +335,16 @@ class StreamAdapterTests(unittest.TestCase):
             manifest["inventory_files"] = None
 
         def mutate_entry_path(manifest: dict) -> None:
-            manifest["entries"][0]["path"] = "records/entities/other.json"
+            self._entry(manifest, "records/entities/E.json")["path"] = "records/entities/other.json"
 
         def mutate_entry_size(manifest: dict) -> None:
-            manifest["entries"][0]["size"] += 1
+            self._entry(manifest, "records/entities/E.json")["size"] += 1
 
         def mutate_entry_mode(manifest: dict) -> None:
-            manifest["entries"][0]["byte_mode"] = "raw"
+            self._entry(manifest, "records/entities/E.json")["byte_mode"] = "raw"
 
         def mutate_entry_sha(manifest: dict) -> None:
-            manifest["entries"][0]["sha256"] = "sha256:" + "d" * 64
+            self._entry(manifest, "records/entities/E.json")["sha256"] = "sha256:" + "d" * 64
 
         mutations.extend(
             (
@@ -387,19 +390,19 @@ class StreamAdapterTests(unittest.TestCase):
         mutations = []
 
         def remove_content_hash(manifest: dict) -> None:
-            manifest["entries"][0].pop("content_hash")
+            self._entry(manifest, "records/entities/E.json").pop("content_hash")
 
         def change_content_hash_algorithm(manifest: dict) -> None:
-            manifest["entries"][0]["content_hash"]["algorithm"] = 2
+            self._entry(manifest, "records/entities/E.json")["content_hash"]["algorithm"] = 2
 
         def change_content_hash_digest(manifest: dict) -> None:
-            manifest["entries"][0]["content_hash"]["digest"] = "0x" + "f" * 64
+            self._entry(manifest, "records/entities/E.json")["content_hash"]["digest"] = "0x" + "f" * 64
 
         def make_content_hash_odd(manifest: dict) -> None:
-            manifest["entries"][0]["content_hash"]["digest"] = "0x" + "f" * 63
+            self._entry(manifest, "records/entities/E.json")["content_hash"]["digest"] = "0x" + "f" * 63
 
         def change_content_hash_canonicalization(manifest: dict) -> None:
-            manifest["entries"][0]["content_hash"]["canonicalizationId"] = "0x" + "1" * 64
+            self._entry(manifest, "records/entities/E.json")["content_hash"]["canonicalizationId"] = "0x" + "1" * 64
 
         def add_content_hash_to_non_json(manifest: dict) -> None:
             manifest["entries"].insert(
@@ -1083,7 +1086,7 @@ class PublicationCatalogTests(unittest.TestCase):
                 entry for entry in manifest["entries"] if entry["path"].endswith(".json")
             )["content_hash"].update({"future": True}),
             "non-JSON content hash": lambda manifest: next(
-                entry for entry in manifest["entries"] if not entry["path"].endswith(".json")
+                entry for entry in manifest["entries"] if entry["path"] == "docs/page.md"
             ).update({"content_hash": {"algorithm": 1, "digest": "0x" + "0" * 64, "canonicalizationId": self.JCS}}),
             "manifest commitment algorithm": lambda manifest: manifest["manifest_commitment"].update({"algorithm": 2}),
             "manifest commitment extra field": lambda manifest: manifest["manifest_commitment"].update({"future": True}),
@@ -1210,7 +1213,12 @@ class PublicationCatalogTests(unittest.TestCase):
             # 3. Mismatch: tree WITH LICENSE, header includes LICENSE, entries omit LICENSE -> both readers reject.
             mismatch_entries = self._commit_manifest_mutation(
                 root,
-                lambda m: m.update({"entries": [e for e in m["entries"] if e["path"] != "LICENSE"]}),
+                lambda m: m.update(
+                    {
+                        "inventory_files": current_files,
+                        "entries": [e for e in m["entries"] if e["path"] != "LICENSE"],
+                    }
+                ),
             )
             with self.assertRaises(CatalogError):
                 catalog_module._read_manifest(root, mismatch_entries)
