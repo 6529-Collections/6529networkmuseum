@@ -18,6 +18,7 @@ from jsonschema import Draft202012Validator, FormatChecker
 from referencing import Registry, Resource
 
 from gif_structure import GIF_SIGNATURES, GifStructureError, parse_gif
+from local_record_schemas import is_local_record_schema
 from promote_casey_publications import mismatches as casey_publication_mismatches
 from proposed_gifts import proposed_gift_issues
 
@@ -499,6 +500,8 @@ def check_declared_schemas(loaded: dict[Path, object]) -> None:
             schema_path = (path.parent / instance["$schema"]).resolve()
         if not schema_path.is_relative_to(ROOT) or not schema_path.is_file():
             fail(f"missing or escaping declared schema: {path.relative_to(ROOT)}")
+        if instance["$schema"] != OFFCHAIN_ENVELOPE_SCHEMA and not is_local_record_schema(schema_path, ROOT / "schemas"):
+            fail(f"declared schema is not a listed local record schema: {path.relative_to(ROOT)}: {schema_path.name}")
         schema = loaded.get(schema_path)
         validate_declared_schema(instance, schema, str(path.relative_to(ROOT)), registry)
 

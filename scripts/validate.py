@@ -23,6 +23,7 @@ from referencing import Registry, Resource
 
 from canonical import canonicalize
 from eip191 import SignatureError, recover_address
+from local_record_schemas import is_local_record_schema
 from safe_fetch import SAFE_FETCH_POLICY_JSON, FetchPolicyError, canonicalize_https_url
 
 SCRIPT_DIR = Path(__file__).resolve().parent
@@ -4135,6 +4136,8 @@ def validate_records(root: Path) -> list[str]:
                 issues.append(f"{relative}: declared local schema is missing or escapes schemas/")
                 records.append((path, record, None))
                 continue
+            if not is_local_record_schema(declared_path, schemas_dir):
+                issues.append(f"{relative}: $schema is not a listed local record schema: {declared_path.name}")
             if isinstance(schema_path_name, str) and declared_path != (schema_root / "schemas" / schema_path_name).resolve():
                 issues.append(f"{relative}: $schema must route to schemas/{schema_path_name}")
             try:
