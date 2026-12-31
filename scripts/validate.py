@@ -4086,10 +4086,11 @@ def validate_records(root: Path) -> list[str]:
             issues.append(f"{relative_path}: duplicate record identifier {identifier}; first seen at {prior.relative_to(root).as_posix()}")
 
     def register_aliases(value: dict[str, Any], path: Path) -> None:
+        # entity_id, relation_id, object_id and accession_lot_id point to a record_id.
+        # Registered here, a wrong value would resolve to the record that carries it.
         alias_keys = {
-            "entity_id", "relation_id", "program_id", "proposal_id", "object_id",
-            "accession_lot_id", "accession_number", "outcome_id", "publication_id", "accession_id",
-            "observation_id", "amendment_id", "candidate_object_id",
+            "program_id", "proposal_id", "accession_number", "outcome_id", "publication_id",
+            "accession_id", "observation_id", "amendment_id", "candidate_object_id",
         }
 
         def visit_nested(item: Any) -> None:
