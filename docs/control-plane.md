@@ -13,7 +13,11 @@ including `allOf`/`anyOf` composition, and validates every routed record,
 including foundation records. It remains authoritative for source-derived
 governance checks, raw evidence manifests, local links, public safety, and
 constructor/reviewer payload hashes. New Stream-envelope records use the same
-schema catalog and semantic checks in `scripts/validate.py`. The required
+schema catalog and semantic checks in `scripts/validate.py`. A record under
+`records/` without the Museum envelope names its schema in `$schema`. Both
+scripts accept only the schemas listed in `scripts/local_record_schemas.py`. If
+its `record_type` is in the controlled vocabulary, `scripts/validate.py` also
+requires the schema given there. The required
 GitHub job `Museum validation` runs both layers.
 
 The complete control plane is deliberately split between JSON Schema and
@@ -198,7 +202,7 @@ Shared Stream schema IDs are copied from the pinned interoperability profile in
 [`docs/stream-interoperability.md`](stream-interoperability.md). Museum-native
 schema IDs are Keccak-256 commitments to their exact `*_V1` literal. The
 controlled-vocabulary catalog is the single machine-readable list of supported
-types, schema paths, workflow states, rights classes, evidence classes, and
+envelope record types, their schema paths, workflow states, rights classes, evidence classes, and
 hash identifiers.
 
 ## Canonicalization and manifests
