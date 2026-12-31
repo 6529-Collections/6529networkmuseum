@@ -78,6 +78,9 @@ class StreamAdapterTests(unittest.TestCase):
         record_path.parent.mkdir(parents=True, exist_ok=True)
         source_bytes = render_json({"envelope": envelope, "payload": payload})
         record_path.write_bytes(source_bytes)
+        license_path = root / "LICENSE"
+        license_bytes = b"Apache-2.0 fixture\n"
+        license_path.write_bytes(license_bytes)
         companion_path = root / "records/entities/Z.txt"
         companion_bytes = b"governed inventory companion\n"
         companion_path.write_bytes(companion_bytes)
@@ -92,21 +95,30 @@ class StreamAdapterTests(unittest.TestCase):
             "inventory_files": list(MANIFEST_INVENTORY_FILES),
             "hash_algorithms": {"keccak256": 1, "sha256": 2},
             "canonicalization": {"name": "RFC8785_JCS", "id": MUSEUM_JCS_ID, "profile": "museum-i-json-v1"},
-            "entries": [
-                {
-                    "path": source_path,
-                    "size": len(normalized_source),
-                    "sha256": sha256_prefixed(normalized_source),
-                    "byte_mode": "lf-normalized",
-                    "content_hash": {"algorithm": 1, "digest": "0x" + keccak256(canonicalize(source_value)).hex(), "canonicalizationId": MUSEUM_JCS_ID},
-                },
-                {
-                    "path": "records/entities/Z.txt",
-                    "size": len(companion_bytes),
-                    "sha256": sha256_prefixed(companion_bytes),
-                    "byte_mode": "lf-normalized",
-                },
-            ],
+            "entries": sorted(
+                [
+                    {
+                        "path": "LICENSE",
+                        "size": len(license_bytes),
+                        "sha256": sha256_prefixed(license_bytes),
+                        "byte_mode": "lf-normalized",
+                    },
+                    {
+                        "path": source_path,
+                        "size": len(normalized_source),
+                        "sha256": sha256_prefixed(normalized_source),
+                        "byte_mode": "lf-normalized",
+                        "content_hash": {"algorithm": 1, "digest": "0x" + keccak256(canonicalize(source_value)).hex(), "canonicalizationId": MUSEUM_JCS_ID},
+                    },
+                    {
+                        "path": "records/entities/Z.txt",
+                        "size": len(companion_bytes),
+                        "sha256": sha256_prefixed(companion_bytes),
+                        "byte_mode": "lf-normalized",
+                    },
+                ],
+                key=lambda item: item["path"],
+            ),
         }
         canonical_manifest_body = canonicalize(manifest_body)
         manifest = dict(manifest_body)
@@ -234,6 +246,9 @@ class StreamAdapterTests(unittest.TestCase):
         subprocess.run(["git", "commit", "-qm", "manifest mutation"], cwd=root, check=True)
         return subprocess.check_output(["git", "rev-parse", "HEAD"], cwd=root, text=True).strip()
 
+    def _entry(self, manifest: dict, path: str) -> dict:
+        return next(entry for entry in manifest["entries"] if entry["path"] == path)
+
     def _recommit_manifest_body(self, manifest: dict) -> None:
         body = copy.deepcopy(manifest)
         body.pop("manifest_commitment", None)
@@ -299,10 +314,10 @@ class StreamAdapterTests(unittest.TestCase):
             manifest["canonicalization"]["future"] = True
 
         def mutate_entry_shape(manifest: dict) -> None:
-            manifest["entries"][0]["future"] = True
+            self._entry(manifest, "records/entities/E.json")["future"] = True
 
         def mutate_unlisted_entry(manifest: dict) -> None:
-            invented = copy.deepcopy(manifest["entries"][0])
+            invented = copy.deepcopy(self._entry(manifest, "records/entities/E.json"))
             invented["path"] = "unlisted/evil.json"
             manifest["entries"].append(invented)
             manifest["entries"].sort(key=lambda entry: entry["path"])
@@ -320,16 +335,16 @@ class StreamAdapterTests(unittest.TestCase):
             manifest["inventory_files"] = None
 
         def mutate_entry_path(manifest: dict) -> None:
-            manifest["entries"][0]["path"] = "records/entities/other.json"
+            self._entry(manifest, "records/entities/E.json")["path"] = "records/entities/other.json"
 
         def mutate_entry_size(manifest: dict) -> None:
-            manifest["entries"][0]["size"] += 1
+            self._entry(manifest, "records/entities/E.json")["size"] += 1
 
         def mutate_entry_mode(manifest: dict) -> None:
-            manifest["entries"][0]["byte_mode"] = "raw"
+            self._entry(manifest, "records/entities/E.json")["byte_mode"] = "raw"
 
         def mutate_entry_sha(manifest: dict) -> None:
-            manifest["entries"][0]["sha256"] = "sha256:" + "d" * 64
+            self._entry(manifest, "records/entities/E.json")["sha256"] = "sha256:" + "d" * 64
 
         mutations.extend(
             (
@@ -375,19 +390,19 @@ class StreamAdapterTests(unittest.TestCase):
         mutations = []
 
         def remove_content_hash(manifest: dict) -> None:
-            manifest["entries"][0].pop("content_hash")
+            self._entry(manifest, "records/entities/E.json").pop("content_hash")
 
         def change_content_hash_algorithm(manifest: dict) -> None:
-            manifest["entries"][0]["content_hash"]["algorithm"] = 2
+            self._entry(manifest, "records/entities/E.json")["content_hash"]["algorithm"] = 2
 
         def change_content_hash_digest(manifest: dict) -> None:
-            manifest["entries"][0]["content_hash"]["digest"] = "0x" + "f" * 64
+            self._entry(manifest, "records/entities/E.json")["content_hash"]["digest"] = "0x" + "f" * 64
 
         def make_content_hash_odd(manifest: dict) -> None:
-            manifest["entries"][0]["content_hash"]["digest"] = "0x" + "f" * 63
+            self._entry(manifest, "records/entities/E.json")["content_hash"]["digest"] = "0x" + "f" * 63
 
         def change_content_hash_canonicalization(manifest: dict) -> None:
-            manifest["entries"][0]["content_hash"]["canonicalizationId"] = "0x" + "1" * 64
+            self._entry(manifest, "records/entities/E.json")["content_hash"]["canonicalizationId"] = "0x" + "1" * 64
 
         def add_content_hash_to_non_json(manifest: dict) -> None:
             manifest["entries"].insert(
@@ -827,7 +842,7 @@ class PublicationCatalogTests(unittest.TestCase):
     def fixture_repo(self) -> tuple[tempfile.TemporaryDirectory, Path, str, str]:
         temporary = tempfile.TemporaryDirectory()
         root = Path(temporary.name)
-        for relative, data in {"docs/page.md": b"# Public page\n", "media/art.png": b"PNG fixture bytes\x00", "records/media-manifest.json": b"{\"media\":true}\n", "schemas/control.json": b"{\"control\":true}\n"}.items():
+        for relative, data in {"LICENSE": b"Apache-2.0 fixture\n", "docs/page.md": b"# Public page\n", "media/art.png": b"PNG fixture bytes\x00", "records/media-manifest.json": b"{\"media\":true}\n", "schemas/control.json": b"{\"control\":true}\n"}.items():
             path = root / Path(*relative.split("/"))
             path.parent.mkdir(parents=True, exist_ok=True)
             path.write_bytes(data)
@@ -1071,7 +1086,7 @@ class PublicationCatalogTests(unittest.TestCase):
                 entry for entry in manifest["entries"] if entry["path"].endswith(".json")
             )["content_hash"].update({"future": True}),
             "non-JSON content hash": lambda manifest: next(
-                entry for entry in manifest["entries"] if not entry["path"].endswith(".json")
+                entry for entry in manifest["entries"] if entry["path"] == "docs/page.md"
             ).update({"content_hash": {"algorithm": 1, "digest": "0x" + "0" * 64, "canonicalizationId": self.JCS}}),
             "manifest commitment algorithm": lambda manifest: manifest["manifest_commitment"].update({"algorithm": 2}),
             "manifest commitment extra field": lambda manifest: manifest["manifest_commitment"].update({"future": True}),
@@ -1132,6 +1147,103 @@ class PublicationCatalogTests(unittest.TestCase):
             rollback = copy.deepcopy(pointer)
             rollback["activation"] = {"actor_id": "test", "activated_at": "2026-08-08T19:02:00Z", "mode": "rollback", "prior_catalog_id": catalog["payload"]["catalog_id"]}
             self.assertTrue(check_append_only_catalog(None, catalog, current_pointer=rollback, retained_catalog_ids={catalog["payload"]["catalog_id"]}))
+        finally:
+            temporary.cleanup()
+
+    def test_manifest_inventory_files_match_generator(self) -> None:
+        import generate_manifest
+        import publication_catalog as catalog_module
+        import stream_adapter as adapter_module
+
+        self.assertEqual(adapter_module.MANIFEST_INVENTORY_FILES, generate_manifest.INVENTORY_FILES)
+        self.assertEqual(catalog_module.MANIFEST_INVENTORY_FILES, generate_manifest.INVENTORY_FILES)
+
+    def test_inventory_files_match_committed_tree_in_both_readers(self) -> None:
+        import publication_catalog as catalog_module
+        import stream_adapter as adapter_module
+
+        for path in ("LICENSE", "docs/viewer.html", "docs/viewer.js", "docs/viewer.mjs"):
+            data, mode = catalog_module.normalized_bytes(path, b"line1\r\nline2\n")
+            self.assertEqual(data, b"line1\nline2\n")
+            self.assertEqual(mode, "lf-normalized")
+
+        legacy_files = list(adapter_module.LEGACY_MANIFEST_INVENTORY_FILES)
+        current_files = list(MANIFEST_INVENTORY_FILES)
+
+        def write_and_commit_manifest(root: Path, manifest_body: dict, message: str) -> str:
+            body = {k: v for k, v in manifest_body.items() if k not in {"manifest_commitment", "manifest_sha256"}}
+            canonical_body = canonicalize(body)
+            body["manifest_commitment"] = {
+                "algorithm": 1,
+                "digest": "0x" + keccak256(canonical_body).hex(),
+                "canonicalizationId": self.JCS,
+            }
+            body["manifest_sha256"] = sha256_prefixed(canonical_body)
+            (root / "release-artifacts/latest/record-manifest.json").write_bytes(render_json(body))
+            subprocess.run(["git", "add", "-A"], cwd=root, check=True)
+            subprocess.run(["git", "commit", "-qm", message], cwd=root, check=True)
+            return subprocess.check_output(["git", "rev-parse", "HEAD"], cwd=root, text=True).strip()
+
+        def check_stream_reader(root: Path, commit: str) -> dict:
+            manifest = json.loads(
+                subprocess.check_output(["git", "show", f"{commit}:release-artifacts/latest/record-manifest.json"], cwd=root)
+            )
+            expected_paths = adapter_module._git_manifest_inventory_paths(root, commit)
+            return adapter_module._manifest_entries(manifest, expected_paths=expected_paths)
+
+        # 1. Current tree WITH LICENSE + matching header & entries -> both readers accept.
+        temporary, root, _candidate, reviewed = self.fixture_repo()
+        try:
+            manifest, entries, _binding = catalog_module._read_manifest(root, reviewed)
+            self.assertEqual(manifest["inventory_files"], current_files)
+            self.assertIn("LICENSE", entries)
+            checked = check_stream_reader(root, reviewed)
+            self.assertIn("LICENSE", checked)
+
+            # 2. Mismatch: tree WITH LICENSE, header omits LICENSE -> both readers reject.
+            mismatch_header = self._commit_manifest_mutation(
+                root,
+                lambda m: m.update({"inventory_files": legacy_files}),
+            )
+            with self.assertRaises(CatalogError):
+                catalog_module._read_manifest(root, mismatch_header)
+            with self.assertRaises(adapter_module.StreamAdapterError):
+                check_stream_reader(root, mismatch_header)
+
+            # 3. Mismatch: tree WITH LICENSE, header includes LICENSE, entries omit LICENSE -> both readers reject.
+            mismatch_entries = self._commit_manifest_mutation(
+                root,
+                lambda m: m.update(
+                    {
+                        "inventory_files": current_files,
+                        "entries": [e for e in m["entries"] if e["path"] != "LICENSE"],
+                    }
+                ),
+            )
+            with self.assertRaises(CatalogError):
+                catalog_module._read_manifest(root, mismatch_entries)
+            with self.assertRaises(adapter_module.StreamAdapterError):
+                check_stream_reader(root, mismatch_entries)
+
+            # 4. Genuine pre-#175 tree WITHOUT LICENSE (no LICENSE blob, legacy header, no LICENSE entry) -> both readers accept.
+            (root / "LICENSE").unlink()
+            pre_manifest = self._manifest_from_worktree(root)
+            pre_manifest["inventory_files"] = legacy_files
+            pre_commit = write_and_commit_manifest(root, pre_manifest, "genuine pre-license tree")
+            manifest_pre, entries_pre, _binding_pre = catalog_module._read_manifest(root, pre_commit)
+            self.assertEqual(manifest_pre["inventory_files"], legacy_files)
+            self.assertNotIn("LICENSE", entries_pre)
+            checked_pre = check_stream_reader(root, pre_commit)
+            self.assertNotIn("LICENSE", checked_pre)
+
+            # 5. Mismatch: tree WITHOUT LICENSE, header includes LICENSE -> both readers reject.
+            mismatch_pre = copy.deepcopy(pre_manifest)
+            mismatch_pre["inventory_files"] = current_files
+            mismatch_pre_commit = write_and_commit_manifest(root, mismatch_pre, "pre-license tree with current header")
+            with self.assertRaises(CatalogError):
+                catalog_module._read_manifest(root, mismatch_pre_commit)
+            with self.assertRaises(adapter_module.StreamAdapterError):
+                check_stream_reader(root, mismatch_pre_commit)
         finally:
             temporary.cleanup()
 

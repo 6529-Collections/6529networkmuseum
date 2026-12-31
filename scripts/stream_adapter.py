@@ -54,9 +54,14 @@ MANIFEST_INVENTORY_FILES = (
     "AGENTS.md",
     "CONTRIBUTING.md",
     "INDEX.md",
+    "LICENSE",
     "README.md",
     "RIGHTS.md",
     "requirements-dev.txt",
+)
+# Manifests committed before #175 (28 December 2026) do not list LICENSE.
+LEGACY_MANIFEST_INVENTORY_FILES = tuple(
+    path for path in MANIFEST_INVENTORY_FILES if path != "LICENSE"
 )
 MAX_STREAM_URI_BYTES = 2048
 MAX_STREAM_DIGEST_BYTES = 128
@@ -380,7 +385,12 @@ def _manifest_entries(
         raise StreamAdapterError("exact B manifest has an invalid type or version")
     if manifest.get("inventory_roots") != list(MANIFEST_INVENTORY_ROOTS):
         raise StreamAdapterError("exact B manifest inventory root pin drifted")
-    if manifest.get("inventory_files") != list(MANIFEST_INVENTORY_FILES):
+    expected_inventory_files = (
+        list(MANIFEST_INVENTORY_FILES)
+        if "LICENSE" in expected_paths
+        else list(LEGACY_MANIFEST_INVENTORY_FILES)
+    )
+    if manifest.get("inventory_files") != expected_inventory_files:
         raise StreamAdapterError("exact B manifest inventory file pin drifted")
     hash_algorithms = manifest.get("hash_algorithms")
     if (
