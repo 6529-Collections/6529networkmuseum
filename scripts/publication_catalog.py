@@ -58,9 +58,8 @@ MANIFEST_INVENTORY_FILES = (
     "requirements-dev.txt",
 )
 # Manifests committed before #175 (28 December 2026) do not list LICENSE.
-ACCEPTED_INVENTORY_FILES = (
-    list(MANIFEST_INVENTORY_FILES),
-    [path for path in MANIFEST_INVENTORY_FILES if path != "LICENSE"],
+LEGACY_MANIFEST_INVENTORY_FILES = tuple(
+    path for path in MANIFEST_INVENTORY_FILES if path != "LICENSE"
 )
 PUBLICATION_INVENTORY_PATH = "schemas/public-publication-inventory.json"
 PUBLICATION_BUNDLE_PATH = "records/publication/visitor-corpus-bundle-v1.json"
@@ -596,7 +595,13 @@ def _read_manifest(
         raise CatalogError("committed whole-release manifest has an invalid type/version")
     if manifest.get("inventory_roots") != list(MANIFEST_INVENTORY_ROOTS):
         raise CatalogError("committed manifest inventory root pin drifted")
-    if manifest.get("inventory_files") not in ACCEPTED_INVENTORY_FILES:
+    has_license = "LICENSE" in tree_reader._entries
+    expected_inventory_files = (
+        list(MANIFEST_INVENTORY_FILES)
+        if has_license
+        else list(LEGACY_MANIFEST_INVENTORY_FILES)
+    )
+    if manifest.get("inventory_files") != expected_inventory_files:
         raise CatalogError("committed manifest inventory file pin drifted")
     if manifest.get("hash_algorithms") != {"keccak256": 1, "sha256": 2}:
         raise CatalogError("committed manifest hash algorithm registry drifted")
@@ -628,6 +633,8 @@ def _read_manifest(
         by_path[path] = entry
     if list(by_path) != sorted(by_path):
         raise CatalogError("committed manifest paths must be sorted")
+    if ("LICENSE" in by_path) != has_license:
+        raise CatalogError("committed manifest LICENSE entry disagrees with committed tree")
     body = dict(manifest)
     body_sha256 = body.pop("manifest_sha256", None)
     commitment = body.pop("manifest_commitment", None)
