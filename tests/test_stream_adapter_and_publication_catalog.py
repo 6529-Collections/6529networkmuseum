@@ -1135,6 +1135,37 @@ class PublicationCatalogTests(unittest.TestCase):
         finally:
             temporary.cleanup()
 
+    def test_manifest_inventory_files_match_generator(self) -> None:
+        import generate_manifest
+        import publication_catalog as catalog_module
+        import stream_adapter as adapter_module
+
+        self.assertEqual(adapter_module.MANIFEST_INVENTORY_FILES, generate_manifest.INVENTORY_FILES)
+        self.assertEqual(catalog_module.MANIFEST_INVENTORY_FILES, generate_manifest.INVENTORY_FILES)
+
+    def test_accepts_pre_license_manifest_and_license_and_viewer_extensions(self) -> None:
+        import publication_catalog as catalog_module
+        import stream_adapter as adapter_module
+
+        for path in ("LICENSE", "docs/viewer.html", "docs/viewer.js", "docs/viewer.mjs"):
+            data, mode = catalog_module.normalized_bytes(path, b"line1\r\nline2\n")
+            self.assertEqual(data, b"line1\nline2\n")
+            self.assertEqual(mode, "lf-normalized")
+
+        legacy_files = [path for path in MANIFEST_INVENTORY_FILES if path != "LICENSE"]
+        temporary, root, _candidate, _reviewed = self.fixture_repo()
+        try:
+            mutated = self._commit_manifest_mutation(
+                root,
+                lambda manifest: manifest.update({"inventory_files": legacy_files}),
+            )
+            manifest, entries, _binding = catalog_module._read_manifest(root, mutated)
+            self.assertEqual(manifest["inventory_files"], legacy_files)
+            checked = adapter_module._manifest_entries(manifest, expected_paths=tuple(sorted(entries)))
+            self.assertEqual(set(checked), set(entries))
+        finally:
+            temporary.cleanup()
+
 
 if __name__ == "__main__":
     unittest.main()

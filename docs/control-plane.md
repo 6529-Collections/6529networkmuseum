@@ -227,7 +227,7 @@ covers `.github/`, `policies/`, `records/`, `schemas/`, `docs/`, `governance/`,
 files and the published Casey Reas generative-system dossier directory at
 `notes/research/generative-systems/casey-reas/`. The root control files are
 `.gitattributes`, `.gitignore`, `AGENTS.md`, `CONTRIBUTING.md`, `INDEX.md`,
-`README.md`, `RIGHTS.md`, and `requirements-dev.txt`. Entries use sorted
+`LICENSE`, `README.md`, `RIGHTS.md`, and `requirements-dev.txt`. Entries use sorted
 repository-relative POSIX paths.
 Generation fails closed if any configured root or named control file is missing,
 linked, a reparse point, or not the expected regular-file/directory type.

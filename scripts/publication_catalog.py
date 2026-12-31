@@ -52,9 +52,15 @@ MANIFEST_INVENTORY_FILES = (
     "AGENTS.md",
     "CONTRIBUTING.md",
     "INDEX.md",
+    "LICENSE",
     "README.md",
     "RIGHTS.md",
     "requirements-dev.txt",
+)
+# Manifests committed before #175 (28 December 2026) do not list LICENSE.
+ACCEPTED_INVENTORY_FILES = (
+    list(MANIFEST_INVENTORY_FILES),
+    [path for path in MANIFEST_INVENTORY_FILES if path != "LICENSE"],
 )
 PUBLICATION_INVENTORY_PATH = "schemas/public-publication-inventory.json"
 PUBLICATION_BUNDLE_PATH = "records/publication/visitor-corpus-bundle-v1.json"
@@ -69,7 +75,8 @@ KECCAK = re.compile(r"^0x[0-9a-f]{64}$")
 CANONICAL_CATALOG_PATH = re.compile(
     rf"^{re.escape(CATALOG_DIR)}/6529NM-PUBCAT-[0-9a-f]{{40}}\.json$"
 )
-TEXT_EXTENSIONS = {".json", ".json.snapshot", ".md", ".py", ".txt", ".yml", ".yaml", ".svg", ".gitattributes", ".gitignore"}
+TEXT_EXTENSIONS = {".json", ".json.snapshot", ".md", ".py", ".txt", ".yml", ".yaml", ".svg", ".gitattributes", ".gitignore", ".html", ".js", ".mjs"}
+TEXT_FILENAMES = {"codeowners", "license"}
 BINARY_EXTENSIONS = {".webp", ".png", ".jpg", ".jpeg", ".gif", ".avif", ".pdf", ".woff", ".woff2", ".ttf"}
 MEDIA_ASSET_EXTENSIONS = BINARY_EXTENSIONS | {".svg"}
 # Activation keeps the 6529.io catalog reader's ceiling (MUSEUM_PUBLICATION_BUNDLE_MAX_BYTES,
@@ -516,7 +523,7 @@ def normalized_bytes(path: str, data: bytes) -> tuple[bytes, str]:
     if lower.endswith(tuple(BINARY_EXTENSIONS)):
         return data, "raw"
     filename = lower.rsplit("/", 1)[-1]
-    if filename != "codeowners" and not any(lower.endswith(extension) for extension in TEXT_EXTENSIONS):
+    if filename not in TEXT_FILENAMES and not any(lower.endswith(extension) for extension in TEXT_EXTENSIONS):
         raise CatalogError(f"unsupported publication document extension: {path}")
     return data.replace(b"\r\n", b"\n").replace(b"\r", b"\n"), "lf-normalized"
 
@@ -589,7 +596,7 @@ def _read_manifest(
         raise CatalogError("committed whole-release manifest has an invalid type/version")
     if manifest.get("inventory_roots") != list(MANIFEST_INVENTORY_ROOTS):
         raise CatalogError("committed manifest inventory root pin drifted")
-    if manifest.get("inventory_files") != list(MANIFEST_INVENTORY_FILES):
+    if manifest.get("inventory_files") not in ACCEPTED_INVENTORY_FILES:
         raise CatalogError("committed manifest inventory file pin drifted")
     if manifest.get("hash_algorithms") != {"keccak256": 1, "sha256": 2}:
         raise CatalogError("committed manifest hash algorithm registry drifted")
