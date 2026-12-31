@@ -54,6 +54,13 @@ class RecordFormatTests(unittest.TestCase):
                 issues = issues_with("object-record.json", ("condition", "observed_at"), value)
                 self.assertTrue(any("condition.observed_at" in issue for issue in issues), "accepted")
 
+    def test_malformed_uri_is_rejected(self) -> None:
+        # The number is the control: the schema's type already refuses it.
+        for value in (5, "not a uri", "http://example.com/bad space"):
+            with self.subTest(value=value):
+                issues = issues_with("governance-decision.json", ("source", "uri"), value)
+                self.assertTrue(any("source.uri" in issue for issue in issues), "accepted")
+
 
 if __name__ == "__main__":
     unittest.main()
