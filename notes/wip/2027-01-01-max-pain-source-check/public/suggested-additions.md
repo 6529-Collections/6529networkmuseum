@@ -26,7 +26,7 @@ Page: [`max-pain-and-frens-project.md`](../../../../records/accessions/6529NM.20
 
 > It burned edition 5741 on 1 February 2026 after paying 0.6675 ETH, and edition 3265 on 1 September 2026 after paying 0.6061 ETH. At block 26,218,159 on 18 October 2026, 4,847 tokens existed; XCOPY's work page shows 4,849, the count when *DAMAGE CONTROL* closed.
 
-**Source.** As in item 1. The event in the receipt records 0.4283012353744914 ETH.
+**Source.** As in item 1. The event in the receipt records 428301235374491413 wei (0.428301235374491413 ETH).
 
 **Suggested wording**, a new sentence after the one quoted:
 

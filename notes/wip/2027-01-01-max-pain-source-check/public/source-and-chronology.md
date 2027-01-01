@@ -73,7 +73,7 @@ Each row gives the claim, where it appears, the source, what the source states, 
 
 | Date | Event | Source | Class |
 |---|---|---|---|
-| 17 November 2026, 08:21:11 | MaxPainFeeHandler, `0x7aca5424c570c2ad530ee3d4dbfd731a9aebacff`, takes edition 2740, token 171000102740, from the strategy contract `0xdfc3af47...5663` and burns it, block 26,433,535, transaction `0xd92b9f19c69e6f98fcd7866db73be3256fceddb291c2f776fe1802e7fdcbf8ce`. The event records 0.4283012353744914 ETH. | Transaction receipt and block, Etherscan API | A |
+| 17 November 2026, 08:21:11 | MaxPainFeeHandler, `0x7aca5424c570c2ad530ee3d4dbfd731a9aebacff`, takes edition 2740, token 171000102740, from the strategy contract `0xdfc3af47...5663` and burns it, block 26,433,535, transaction `0xd92b9f19c69e6f98fcd7866db73be3256fceddb291c2f776fe1802e7fdcbf8ce`. The event records 428301235374491413 wei (0.428301235374491413 ETH). | Transaction receipt and block, Etherscan API | A |
 
 With this burn, 2,548 of the 7,394 tokens have been burned and 4,846 exist. `ownerOf` for token 171000102740 reverts with "owner query for nonexistent token". No later mint event exists.
 
