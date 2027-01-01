@@ -2,6 +2,10 @@
 
 This append-oriented log preserves work state across task compaction and agent handoff. It is operational memory, not adopted policy.
 
+## 2027-01-01: *MAX PAIN* #4188/7394 source check
+
+Contributor maxand98 submits a check of the public record of XCOPY, *MAX PAIN* #4188/7394 (accession `6529NM.2026.004`) against its cited sources, under `notes/wip/2027-01-01-max-pain-source-check/`, as the contributor exercise in pull request #162. No wrong statement was found. On 17 November 2026, after the research cutoff, the third-party burn contract burned edition 2740, leaving 4,846 tokens. The notes suggest a dated note on three pages. No Museum record is changed. Maintainers decide what, if anything, moves into the pages.
+
 ## 2026-12-14: Chromie Squiggle script notes and display and custody projects
 
 Contributor maxand98 (ab5d.xyz) submits notes for the Chromie Squiggle study and series essay under `notes/wip/2026-12-14-chromie-squiggle-contribution/`: six script notes checked against the stored script and Art Blocks' features for all 10,000 tokens, SquiggleDAO's Display Station and Artist Box, a sourced chronology and a rights note. No Museum record is changed. Maintainers decide what, if anything, moves into the study or the essay; the comparison token #1739 is held by ab5d.xyz and is not offered to the Museum.
