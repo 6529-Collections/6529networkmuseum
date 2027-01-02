@@ -1302,9 +1302,8 @@ class Build:
         self.emit(obs, f"Wave status of decision {serial}: {status}", kind_area="step:api_status", sources=[path])
         body = {"decided_by": [{"agent": f"https://6529.io/waves/{wave}", "role": "tdh_vote"}],
                 "text": lang(text[:8000] or title), "outcome": outcome if TOKEN_RE.match(outcome) else "open"}
-        refs = [r for r in src.get("references") or [] if isinstance(r, str) and r.startswith("6529NM-GOV-")]
-        if refs:
-            body["authority"] = sref(refs[0], "PRV_DECISION")
+        # PRV_DECISION authority is the policy or mandate the decision rests on. General references do not
+        # establish that mandate; they remain in ext.6529networkmuseum.references (Museum issue 198).
         about = [{"role": "primary", "ref": url}] if url and URI_RE.match(url) else []
         for ref in (self.gov_about.get(lid, []) if kind not in ("policy_adoption", "governance") else []):
             about.append({"role": "program" if ref in self.src and self.src[ref]["rt"] == "ACCESSION_PROGRAM"

@@ -1,7 +1,7 @@
 """Tests for the fixes to the release 17 builder (../museum-b3r17/ and ../museum-b3r17-chain/) that later mainnet
 releases build with. Each case is one rule of the builder on small synthetic inputs. The builder's modules are
 loaded from a stand-in folder with a stub of the toolkit's profile tools and empty earlier document ID lists; nothing
-reads a chain, a gateway or the Museum repository.
+reads a chain or a gateway. The review check tests create their own small git repository.
 
     python -m unittest discover -s tools/registry-release/mainnet -p "test_*.py"
 """
@@ -9,6 +9,7 @@ from __future__ import annotations
 
 import hashlib
 import importlib
+import json
 import os
 import pathlib
 import stat
@@ -567,6 +568,205 @@ class PlanOutputs(unittest.TestCase):
         gone = lines.index('(HERE / "manifest.json").unlink(missing_ok=True)')
         first = next(i for i, x in enumerate(lines) if x.startswith('(HERE / "plan.json").write_text'))
         self.assertLess(gone, first)
+
+
+class WaveDecisionAuthority(unittest.TestCase):
+    """Museum issue 198: a general reference does not identify the policy or mandate a Wave decision rests on."""
+
+    def build(self, lid, payload=None, entry=None):
+        emitted = []
+
+        class Builder:
+            live_wave = {}
+            register_snapshot = "2026-06-06T00:00:00Z"
+            gov_about = {}
+            entities = {}
+            src = {}
+            adopts = {}
+            policy_docs = {}
+
+            def __init__(self):
+                self.decision_titles = {}
+                self.t = self
+
+            def blob_url(self, path):
+                return "https://example.org/" + path
+
+            def read(self, path):
+                return b"{}"
+
+            def content_ref(self, path, data, media_type):
+                return None
+
+            def convert_evidence(self, evidence):
+                return [], False
+
+            def gap(self, *args, **kwargs):
+                pass
+
+            def check_decision_time(self, *args):
+                pass
+
+            def gov_kind(self, src, lid=None):
+                return "governance"
+
+            def core(self, family, kind, lid, effective_at, body, evidence, **kwargs):
+                return {"record_type": family, "kind": kind, "body": body, "ext": kwargs.get("ext"),
+                        "about": kwargs.get("about")}
+
+            def emit(self, p, label, **kwargs):
+                emitted.append(p)
+
+        b = Builder()
+        if entry is None:
+            B.Build.wave_decision(b, lid, {"payload": payload, "path": f"records/governance/{lid}.json"})
+        else:
+            B.Build.wave_decision(b, lid, entry=entry)
+        decisions = [p for p in emitted if p["record_type"] == "PRV_DECISION"]
+        self.assertEqual(len(decisions), 1)
+        return decisions[0]
+
+    def decision(self, references=None):
+        p = {"decision_status": "adopted", "title": "A Wave decision",
+             "authority_effect": "The Network adopted this decision.",
+             "effective_at": "2026-06-04T11:50:19Z", "observed_at": "2026-06-04T12:00:00Z",
+             "source": {"wave_serial": "1052437", "drop_id": "example", "status": "WINNER",
+                        "uri": "https://6529.io/waves/example"}}
+        if references is not None:
+            p["references"] = references
+        return p
+
+    def test_later_policy_is_kept_as_a_reference_not_as_authority(self):
+        refs = ["6529NM-GOV-1052604", "6529NM-GOV-1052812", "6529NM.2026.002"]
+        source = self.decision(list(refs))
+        for order in (refs, list(reversed(refs))):
+            source["references"] = list(order)
+            with self.subTest(order=order):
+                d = self.build("6529NM-GOV-1052437", source)
+                self.assertNotIn("authority", d["body"])
+                self.assertEqual(d["ext"]["references"], order)
+                self.assertEqual(source["references"], order)
+                self.assertEqual(d["body"]["outcome"], "adopted")
+                self.assertEqual(d["body"]["text"], B.lang("The Network adopted this decision."))
+
+    def test_two_policies_referring_to_each_other_do_not_form_an_authority_loop(self):
+        a = self.build("6529NM-GOV-1052604", self.decision(["6529NM-GOV-1052812"]))
+        b = self.build("6529NM-GOV-1052812", self.decision(["6529NM-GOV-1052604"]))
+        self.assertNotIn("authority", a["body"])
+        self.assertNotIn("authority", b["body"])
+        self.assertEqual(a["ext"]["references"], ["6529NM-GOV-1052812"])
+        self.assertEqual(b["ext"]["references"], ["6529NM-GOV-1052604"])
+
+    def test_decision_without_references_has_no_authority(self):
+        d = self.build("6529NM-GOV-1052437", self.decision())
+        self.assertNotIn("authority", d["body"])
+        self.assertNotIn("references", d["ext"])
+
+    def test_register_fallback_does_not_infer_authority(self):
+        entry = {"serial_no": 1052437, "title": "A register entry", "governance_effect": "adopted",
+                 "created_at": "2026-06-02T14:13:36Z", "observed_wave_status": "WINNER",
+                 "references": ["6529NM-GOV-1052604"]}
+        d = self.build("6529NM-GOV-1052437", entry=entry)
+        self.assertNotIn("authority", d["body"])
+        self.assertEqual(d["ext"]["references"], ["6529NM-GOV-1052604"])
+
+
+class WaveDecisionAuthorityReview(unittest.TestCase):
+    """The review check accepts the removal of an inferred authority only while the references remain."""
+
+    def check(self, change=None):
+        import copy
+        with tempfile.TemporaryDirectory(prefix="authority-review-") as tmp:
+            s = pathlib.Path(tmp)
+            b, repo, out = s / "b", s / "repo", s / "build"
+            for d in (b, repo / "records/governance", out):
+                d.mkdir(parents=True)
+            lid = "6529NM-GOV-1052437"
+            path = "records/governance/6529NM-GOV-1052437-ADOPTION.json"
+            refs = ["6529NM-GOV-1052604", "6529NM-GOV-1052812"]
+
+            def write(p, value):
+                p.write_text(json.dumps(value), encoding="utf8")
+
+            def git(*args):
+                return subprocess.run(
+                    ["git", "-C", str(repo), "-c", "user.name=maxand98",
+                     "-c", "user.email=252098185+maxand98@users.noreply.github.com", "-c", "commit.gpgsign=false",
+                     *args], check=True, capture_output=True, text=True).stdout.strip()
+
+            write(repo / path, {"payload": {"record_type": "GOVERNANCE_DECISION", "decision_id": lid,
+                                            "references": refs}})
+            git("init", "-q")
+            git("add", ".")
+            git("commit", "-q", "-m", "Source")
+            commit = git("rev-parse", "HEAD")
+            before = {"record_type": "PRV_DECISION", "status": "active", "effective_at": "2026-06-04T11:50:19Z",
+                      "body": {"authority": {"record_type": "PRV_DECISION", "local_id": refs[0]},
+                               "outcome": "adopted"},
+                      "ext": {"6529networkmuseum": {"references": refs, "wave_serial": "1052437",
+                                                    "source_path": path}}}
+            after = copy.deepcopy(before)
+            del after["body"]["authority"]
+            row = {"local_id": lid, "payload": "after.json", "priorVersion": 1, "sources": [path], "record_type": "PRV_DECISION"}
+            if change:
+                change(before, after, row)
+            lid = row["local_id"]
+            write(s / "before.json", before)
+            write(out / "after.json", after)
+            write(out / "records.json", {"museumRepo": str(repo), "museumCommit": commit, "records": [row]})
+            write(b / "current.json", {"subjects": {lid: {
+                "earlier_effective_at": {"1": before["effective_at"]}, "payload": "before.json",
+                "record_type": before["record_type"]}}})
+            write(out / "current-after.json", {lid: {"payload": "build/after.json", "status": after["status"]}})
+            write(out / "sha-check.json", [])
+            write(out / "file-index.local.json", {"files": {}})
+            write(out / "folders.json", {})
+            write(out / "files.json", {})
+            script = (BUILDER / "review_checks.py").read_text(encoding="utf8")
+            marker = 'R3_COMMIT = "c954f26e4015331a6f4ed6c9f490617f7cf3d8c3"'
+            self.assertIn(marker, script)
+            (b / "review_checks.py").write_text(script.replace(marker, f'R3_COMMIT = "{commit}"'), encoding="utf8")
+            run = subprocess.run([sys.executable, str(b / "review_checks.py"), str(out)],
+                                 capture_output=True, text=True)
+            self.assertTrue((out / "review-checks.json").exists(), run.stdout + run.stderr)
+            report = json.loads((out / "review-checks.json").read_text(encoding="utf8"))
+            return run.returncode, report
+
+    def test_inferred_authority_can_be_removed_with_references_kept(self):
+        code, report = self.check()
+        self.assertEqual(code, 0, report)
+        self.assertEqual(report["dropped_leaves"],
+                         {"6529NM-GOV-1052437": ["body.authority.local_id", "body.authority.record_type"]})
+
+    def test_other_dropped_fields_still_fail(self):
+        def authority(before, after, row):
+            before["body"]["authority"]["local_id"] = "6529NM-GOV-1052812"
+
+        def references(before, after, row):
+            del after["ext"]["6529networkmuseum"]["references"]
+
+        def outcome(before, after, row):
+            after["body"].pop("outcome")
+
+        def different_record(before, after, row):
+            before["record_type"] = after["record_type"] = "PRV_DOCUMENT"
+
+        def no_source(before, after, row):
+            row["sources"] = []
+
+        expected = {
+            "authority": ["body.authority.local_id", "body.authority.record_type"],
+            "references": ["body.authority.local_id", "body.authority.record_type"],
+            "outcome": ["body.outcome"],
+            "different record": ["body.authority.local_id", "body.authority.record_type"],
+            "no source": ["body.authority.local_id", "body.authority.record_type"],
+        }
+        for name, fn in (("authority", authority), ("references", references), ("outcome", outcome),
+                         ("different record", different_record), ("no source", no_source)):
+            with self.subTest(name=name):
+                code, report = self.check(fn)
+                self.assertEqual(code, 1, report)
+                self.assertEqual([x[1] for x in report["dropped_without_source_change"]], expected[name])
 
 
 if __name__ == "__main__":

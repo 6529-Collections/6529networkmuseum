@@ -455,5 +455,10 @@ and that it stops on a tombstoned relation a source still makes. Bash runs the G
 it. Node runs `registrations_r17.mjs` from a folder whose path holds a space and a `%`, with a stand-in toolkit that
 stops it before it reads a chain. For each fix to a rule of these scripts, a case fails under the old code.
 
+Six further tests cover the authority of Wave decisions. Four run `wave_decision` and check that the builder keeps
+general references without copying the first one into `body.authority`. Two run `review_checks.py` and check that it
+accepts only the removal of an inferred authority with its references retained. See [Authority of Wave
+decisions](../README.md#authority-of-wave-decisions).
+
 The tests run on the deploy day, on the checkout in use ([On the deploy day](#on-the-deploy-day)). The repository's
 CI does not run them, since its Python packages do not include `eth_abi`.

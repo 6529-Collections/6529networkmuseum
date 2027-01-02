@@ -4,7 +4,8 @@ build/current-after.json, current.json and the Museum clone), independent of the
 1. no effective_at regression: each new version's effective_at is at or after every earlier version's;
 2. no dropped field without a source change: every leaf a new version drops from the version it follows is
    listed, and one under body, about or a term list must come with a change in the Museum source (or be a
-   re-pointed reference);
+   re-pointed reference, or the removal of a Wave decision's authority that the earlier builder inferred from its
+   general references, which the new version keeps);
 3. no active record names a non-active subject (or a subject no release holds), across the catalog after
    release 4;
 4. every SHA-256 beside a CID or repository path matches its bytes (build/sha-check.json);
@@ -76,6 +77,42 @@ def source_changed(paths):
     return False
 
 
+def removed_inferred_authority(lid: str, field: str, before: dict, after: dict, paths: list):
+    """The earlier builder took a Wave decision's authority from its first general governance reference.
+    The new version may drop that authority when both versions and the Museum source keep the same references."""
+    if field not in ("body.authority.record_type", "body.authority.local_id"):
+        return False
+    if not re.fullmatch(r"6529NM-GOV-\d+", lid):
+        return False
+    if before.get("record_type") != "PRV_DECISION" or after.get("record_type") != "PRV_DECISION":
+        return False
+    if "authority" in (after.get("body") or {}):
+        return False
+    old = (before.get("ext") or {}).get("6529networkmuseum") or {}
+    new = (after.get("ext") or {}).get("6529networkmuseum") or {}
+    refs = new.get("references")
+    if not isinstance(refs, list) or refs != old.get("references") or not new.get("wave_serial") \
+            or new.get("wave_serial") != old.get("wave_serial"):
+        return False
+    gov = [r for r in refs if isinstance(r, str) and r.startswith("6529NM-GOV-")]
+    if not gov or before["body"].get("authority") != {"record_type": "PRV_DECISION", "local_id": gov[0]}:
+        return False
+    path = new.get("source_path")
+    if not isinstance(path, str) or path not in paths or path != old.get("source_path") \
+            or not path.startswith("records/governance/"):
+        return False
+    data = git("show", f"{commit}:{path}")
+    if not data:
+        return False
+    d = json.loads(data)
+    src = d.get("payload", d)
+    if path == "records/governance/decisions.json":
+        src = next((e for e in src.get("records", []) if e.get("decision_id") == lid), {})
+    elif src.get("record_type") != "GOVERNANCE_DECISION" or src.get("decision_id") != lid:
+        return False
+    return src.get("references") == refs
+
+
 # 1 and 2
 regress, dropped = [], defaultdict(list)
 unexplained = []
@@ -94,7 +131,7 @@ for r in meta["records"]:
         for k in gone:
             dropped[lid].append(k)
             if re.match(r"^(body|about)\b", k) or "classified_as" in k:
-                if not changed_src:
+                if not changed_src and not removed_inferred_authority(lid, k, c, p, r["sources"]):
                     unexplained.append((lid, k, fa[k]))
 report["effective_at_regressions"] = regress
 report["dropped_leaves"] = {lid: v for lid, v in dropped.items()}

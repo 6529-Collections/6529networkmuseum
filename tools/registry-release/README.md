@@ -207,6 +207,12 @@ The release 6 copies in `museum-b3r6/` keep the first, second, fourth and fifth 
 - `plan_r17.py`: an earlier `plan.json` goes before the new manifest is written.
 - `current.py`, `rel17_checks.py`: a docstring and a message now say what the code does.
 
+### Authority of Wave decisions
+
+`museum-b3r17/build_r4.py` builds Wave decisions without `body.authority`. The [PRV_DECISION definition](https://github.com/6529-Collections/6529-provenance-app/blob/main/profile/docs/families/PRV_DECISION.md) defines that optional field as the policy or mandate the decision rests on. The builder keeps each Museum record's `references`, in their original order, in `ext.6529networkmuseum.references`. Accessions and authorisations keep the authority links that their own records name.
+
+`museum-b3r17/review_checks.py` accepts the removal of an authority that the earlier builder took from the first governance reference, provided that both versions keep the same references and those references match the Museum source. It still rejects other unexplained removals. The `WaveDecisionAuthority` and `WaveDecisionAuthorityReview` tests in [`test_builder_fixes.py`](mainnet/test_builder_fixes.py) run the decision builder and the review check on small inputs.
+
 ## Repository records and registry versions
 
 A repository record's `record_version` and a subject's version number on the registry are independent; the
