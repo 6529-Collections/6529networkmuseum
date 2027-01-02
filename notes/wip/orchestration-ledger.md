@@ -2,6 +2,10 @@
 
 This append-oriented log preserves work state across task compaction and agent handoff. It is operational memory, not adopted policy.
 
+## 2027-01-02: Assembly metadata status
+
+Contributor maxand98 corrects the metadata status of 31 pending Assembly work records to green, matching their condition reports, and adds a check that shared condition statuses agree. See [the correction note](2027-01-02-assembly-metadata-status.md). Quantum Art redirected the metadata of 17 of these works on 19 December 2026; the new files changed only the external link. The accession snapshots remain unchanged. Independent review is pending.
+
 ## 2027-01-01: *MAX PAIN* #4188/7394 source check
 
 Contributor maxand98 submits a check of the public record of XCOPY, *MAX PAIN* #4188/7394 (accession `6529NM.2026.004`) against its cited sources, under `notes/wip/2027-01-01-max-pain-source-check/`, as the contributor exercise in pull request #162. No wrong statement was found. On 17 November 2026, after the research cutoff, the third-party burn contract burned edition 2740, leaving 4,846 tokens. The notes suggest a dated note on three pages. No Museum record is changed. Maintainers decide what, if anything, moves into the pages.

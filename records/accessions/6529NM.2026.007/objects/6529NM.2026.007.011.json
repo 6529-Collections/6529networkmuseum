@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x59aca471f3e1b70236c87e0556617b678ceee8890fd056bca0c5ca4777a03f58"
+      "digest": "0x05377be2f4175e2256e36a5911845783ecd53e53327325dcad4dae6e95e79ea6"
     },
     "effectiveAt": 1795962600,
     "recordType": "WORK_DESCRIPTION",
@@ -53,7 +53,7 @@
       "behavior": "not_applicable",
       "dependencies": "amber",
       "documentation": "green",
-      "metadata": "amber",
+      "metadata": "green",
       "method": "Condition check 6529NM.2026.007.COND.011.",
       "narrative": "The token, its metadata and its media are intact, and the media file decodes completely. Foundation's site shows a closure notice dated 27 April 2026 (status 200, title \"Foundation is offline\", read 29 November 2026). The contract stays on Ethereum and the metadata and media stay on IPFS, independent of the site.",
       "observed_at": "2026-11-29T14:12:57.396Z",
@@ -91,7 +91,7 @@
     },
     "object_id": "6529NM.2026.007.011",
     "observed_at": "2026-11-29T14:12:57.396Z",
-    "payload_sha256": "sha256:a9ef6b3dcdb394eb419646c079c50cc4d469b622fa65b1131488c168bbe1782d",
+    "payload_sha256": "sha256:1509ed098a22aa004822a2df4c16122b5019ba0841add2cda77ed3195723130e",
     "preservation": {
       "fixity_sha256": "sha256:5d6c2173e6f6513365c4657c6f0fde2d899abd624a174b2911833795837b5de5",
       "observed_at": "2026-11-29T14:12:57.396Z",
