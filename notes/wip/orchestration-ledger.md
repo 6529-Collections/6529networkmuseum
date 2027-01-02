@@ -2,6 +2,10 @@
 
 This append-oriented log preserves work state across task compaction and agent handoff. It is operational memory, not adopted policy.
 
+## 2027-01-02: Authority of Wave decisions
+
+Contributor maxand98 changes the registry builder so that Wave decisions no longer take their authority from the first general reference. Eighteen of the 20 Wave decisions in mainnet release 1 carry such an authority. Their references remain. See [the correction note](2027-01-02-wave-decision-authority.md). Independent review is pending.
+
 ## 2027-01-02: Assembly metadata status
 
 Contributor maxand98 corrects the metadata status of 31 pending Assembly work records to green, matching their condition reports, and adds a check that shared condition statuses agree. See [the correction note](2027-01-02-assembly-metadata-status.md). Quantum Art redirected the metadata of 17 of these works on 19 December 2026; the new files changed only the external link. The accession snapshots remain unchanged. Independent review is pending.
