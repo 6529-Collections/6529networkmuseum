@@ -4012,6 +4012,42 @@ def validate_proposed_acquisition_layout(root: Path, records: Iterable[tuple[Pat
     return issues
 
 
+def validate_condition_consistency(
+    root: Path, records: Iterable[tuple[Path, dict[str, Any], dict[str, Any] | None]]
+) -> list[str]:
+    """Compare shared statuses with the condition report paired to each work."""
+    entries = list(records)
+    reports = {
+        path: payload
+        for path, _record, payload in entries
+        if isinstance(payload, dict) and payload.get("record_type") == "CONDITION_REPORT"
+    }
+    issues: list[str] = []
+    fields = ("token", "metadata", "script", "dependencies", "rendering", "behavior", "documentation")
+    for path, _record, payload in entries:
+        if not isinstance(payload, dict) or payload.get("record_type") != "WORK_DESCRIPTION":
+            continue
+        relative = path.relative_to(root)
+        parts = relative.parts
+        if len(parts) != 5 or parts[:2] != ("records", "accessions") or parts[3] != "objects":
+            continue
+        report_path = path.parent.parent / "technical" / path.name
+        report = reports.get(report_path)
+        if report is None or report.get("object_id") != payload.get("object_id"):
+            continue
+        condition = payload.get("condition")
+        assessments = report.get("assessments")
+        if not isinstance(condition, dict) or not isinstance(assessments, dict):
+            continue
+        for field in fields:
+            if field in condition and field in assessments and condition[field] != assessments[field]:
+                issues.append(
+                    f"{relative.as_posix()}: condition.{field} is {condition[field]!r}, "
+                    f"but {report_path.relative_to(root).as_posix()} assessments.{field} is {assessments[field]!r}"
+                )
+    return issues
+
+
 def validate_records(root: Path) -> list[str]:
     issues: list[str] = []
     schema_root = root if (root / "schemas").is_dir() else REPO_ROOT
@@ -4189,6 +4225,7 @@ def validate_records(root: Path) -> list[str]:
         if isinstance(record.get("envelope"), dict):
             issues.extend(f"{relative}: {message}" for message in validate_semantics(record, vocabularies, identity_inventory, root))
         records.append((path, record, payload))
+    issues.extend(validate_condition_consistency(root, records))
     issues.extend(
         validate_proposed_acquisition_layout(
             root,

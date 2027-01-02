@@ -4,7 +4,7 @@
     "contentHash": {
       "algorithm": 1,
       "canonicalizationId": "0x886c7c89c308c459ca8a626e0ef36a5ea9f4c7a7b56aaf86c71a2ddf3b4f9044",
-      "digest": "0x6fa46507643b35c9dcd802dc4b8b828a9d9a7a6674be6996db019cbec2a97ac4"
+      "digest": "0x7aeb905677df0ee96c94e4211edf9347bc7923ad1a2614b2895cc2e9bc16b594"
     },
     "effectiveAt": 1795962600,
     "recordType": "WORK_DESCRIPTION",
@@ -50,7 +50,7 @@
       "behavior": "not_applicable",
       "dependencies": "amber",
       "documentation": "green",
-      "metadata": "amber",
+      "metadata": "green",
       "method": "Condition check 6529NM.2026.007.COND.042.",
       "narrative": "The token, its metadata and its media are intact, and the media file decodes completely. Quantum Art's metadata links to https://quantum.art. The contract stays on Ethereum and the metadata and media stay on IPFS, independent of that site.",
       "observed_at": "2026-11-29T14:12:57.396Z",
@@ -88,7 +88,7 @@
     },
     "object_id": "6529NM.2026.007.042",
     "observed_at": "2026-11-29T14:12:57.396Z",
-    "payload_sha256": "sha256:f1d9c53851edc21f0fbba98f1525a0882e8edfb5fbe1db4c843dcdcfb9e4e3b6",
+    "payload_sha256": "sha256:8346d40a2bab933c3e1f31e6388f9a22b7e1154c21df0d71430c81e3e4126e56",
     "preservation": {
       "fixity_sha256": "sha256:5d6c2173e6f6513365c4657c6f0fde2d899abd624a174b2911833795837b5de5",
       "observed_at": "2026-11-29T14:12:57.396Z",

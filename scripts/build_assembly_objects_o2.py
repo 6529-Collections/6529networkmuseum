@@ -481,7 +481,9 @@ def build(context: Context, number: int) -> dict[Path, bytes]:
             "behavior": "green" if is_video else "not_applicable",
             "dependencies": "amber",
             "documentation": documentation,
-            "metadata": "amber",
+            # Report the metadata observed on the stated date. Contract and
+            # retrieval risks have separate assessments in the condition report.
+            "metadata": assessments["metadata"],
             "method": f"Condition check {condition_id}.",
             "narrative": condition_narrative,
             "observed_at": context.evidence["observed_at"],
